@@ -1,0 +1,2098 @@
+{
+  "version": "2.0.0",
+  "rules": [
+    {
+      "rule_id": "pgx_citalopram_cyp2c19_pm_v1",
+      "layer": "pgx",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "exposureRiskDelta": 32,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "consider_lower_exposure_risk_alternative_or_monitoring",
+        "patientText": "CYP2C19 poor metabolism may increase exposure in this prototype.",
+        "clinicianText": "Reduced CYP2C19 function may increase exposure; review dose, QT, and monitoring context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism",
+        "expectedEffect": "higher plasma exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_citalopram_cyp2c19_um_v1",
+      "layer": "pgx",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "efficacyRiskDelta": 30,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "consider_alternative_or_response_monitoring",
+        "patientText": "CYP2C19 ultrarapid metabolism may lower exposure.",
+        "clinicianText": "Increased CYP2C19 function may reduce exposure and response probability; review alternative or monitoring context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2C19 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_citalopram_cyp2c19_im_v1",
+      "layer": "pgx",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -8,
+        "exposureRiskDelta": 10,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_exposure_context",
+        "patientText": "CYP2C19 intermediate metabolism modestly increases exposure uncertainty.",
+        "clinicianText": "Intermediate CYP2C19 function may modestly increase exposure; review dose and tolerability context."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_escitalopram_cyp2c19_pm_v1",
+      "layer": "pgx",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "exposureRiskDelta": 32,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "consider_lower_exposure_risk_alternative_or_monitoring",
+        "patientText": "CYP2C19 poor metabolism may increase exposure in this prototype.",
+        "clinicianText": "Reduced CYP2C19 function may increase exposure; review dose, QT, and monitoring context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism",
+        "expectedEffect": "higher plasma exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_escitalopram_cyp2c19_um_v1",
+      "layer": "pgx",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "efficacyRiskDelta": 30,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "consider_alternative_or_response_monitoring",
+        "patientText": "CYP2C19 ultrarapid metabolism may lower exposure.",
+        "clinicianText": "Increased CYP2C19 function may reduce exposure and response probability; review alternative or monitoring context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2C19 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_escitalopram_cyp2c19_im_v1",
+      "layer": "pgx",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -8,
+        "exposureRiskDelta": 10,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_exposure_context",
+        "patientText": "CYP2C19 intermediate metabolism modestly increases exposure uncertainty.",
+        "clinicianText": "Intermediate CYP2C19 function may modestly increase exposure; review dose and tolerability context."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_sertraline_cyp2c19_poor_v1",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 22,
+        "efficacyRiskDelta": 0,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_exposure_and_tolerability_context",
+        "patientText": "CYP2C19 poor metabolism may increase sertraline exposure.",
+        "clinicianText": "CYP2C19 poor metabolism may increase sertraline exposure. CYP2B6 also contributes and missing CYP2B6 should lower confidence."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "CYP2C19 contribution to sertraline metabolism",
+        "expectedEffect": "altered exposure",
+        "riskType": "exposure_or_response"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_sertraline_cyp2c19_intermediate_v1",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -8,
+        "exposureRiskDelta": 10,
+        "efficacyRiskDelta": 0,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_exposure_and_tolerability_context",
+        "patientText": "CYP2C19 intermediate metabolism modestly increases exposure uncertainty.",
+        "clinicianText": "CYP2C19 intermediate metabolism modestly increases exposure uncertainty. CYP2B6 also contributes and missing CYP2B6 should lower confidence."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2C19 contribution to sertraline metabolism",
+        "expectedEffect": "altered exposure",
+        "riskType": "exposure_or_response"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_sertraline_cyp2c19_rapid_v1",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -8,
+        "exposureRiskDelta": 0,
+        "efficacyRiskDelta": 12,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_exposure_and_tolerability_context",
+        "patientText": "CYP2C19 rapid metabolism may lower exposure in the pathway model.",
+        "clinicianText": "CYP2C19 rapid metabolism may lower exposure in the pathway model. CYP2B6 also contributes and missing CYP2B6 should lower confidence."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2C19 contribution to sertraline metabolism",
+        "expectedEffect": "altered exposure",
+        "riskType": "exposure_or_response"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_sertraline_cyp2c19_ultrarapid_v1",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -14,
+        "exposureRiskDelta": 0,
+        "efficacyRiskDelta": 22,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_exposure_and_tolerability_context",
+        "patientText": "CYP2C19 ultrarapid metabolism may lower exposure.",
+        "clinicianText": "CYP2C19 ultrarapid metabolism may lower exposure. CYP2B6 also contributes and missing CYP2B6 should lower confidence."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2C19 contribution to sertraline metabolism",
+        "expectedEffect": "altered exposure",
+        "riskType": "exposure_or_response"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_sertraline_cyp2b6_poor_v1",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2B6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -10,
+        "exposureRiskDelta": 14,
+        "evidenceConfidenceDelta": 3
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2b6_context",
+        "patientText": "CYP2B6 reduced function may increase sertraline exposure in this prototype.",
+        "clinicianText": "CYP2B6 is modeled as a secondary sertraline pathway; use as supportive rather than dominant evidence."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2B6 pathway activity",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_sertraline_cyp2b6_intermediate_v1",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2B6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -5,
+        "exposureRiskDelta": 7,
+        "evidenceConfidenceDelta": 3
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2b6_context",
+        "patientText": "CYP2B6 reduced function may increase sertraline exposure in this prototype.",
+        "clinicianText": "CYP2B6 is modeled as a secondary sertraline pathway; use as supportive rather than dominant evidence."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2B6 pathway activity",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_paroxetine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "interactionRiskDelta": 4,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_cyp2d6_exposure_context",
+        "patientText": "CYP2D6 poor metabolism may increase exposure for CYP2D6-substrate antidepressants.",
+        "clinicianText": "paroxetine has CYP2D6 pathway contribution; poor functional phenotype increases exposure risk in this prototype."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_paroxetine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -12,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_response_context",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower exposure for some CYP2D6-substrate antidepressants.",
+        "clinicianText": "paroxetine CYP2D6 ultrarapid status is modeled as lower exposure/response uncertainty; actionability varies by drug."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_paroxetine_cyp2d6_im_v1",
+      "layer": "pgx",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 8,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "monitor_tolerability_context",
+        "patientText": "CYP2D6 intermediate metabolism creates modest exposure uncertainty.",
+        "clinicianText": "paroxetine CYP2D6 intermediate function is modeled as modestly increased exposure."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_fluoxetine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "interactionRiskDelta": 4,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2d6_exposure_context",
+        "patientText": "CYP2D6 poor metabolism may increase exposure for CYP2D6-substrate antidepressants.",
+        "clinicianText": "fluoxetine has CYP2D6 pathway contribution; poor functional phenotype increases exposure risk in this prototype."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_fluoxetine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -12,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_response_context",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower exposure for some CYP2D6-substrate antidepressants.",
+        "clinicianText": "fluoxetine CYP2D6 ultrarapid status is modeled as lower exposure/response uncertainty; actionability varies by drug."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_fluoxetine_cyp2d6_im_v1",
+      "layer": "pgx",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 8,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "monitor_tolerability_context",
+        "patientText": "CYP2D6 intermediate metabolism creates modest exposure uncertainty.",
+        "clinicianText": "fluoxetine CYP2D6 intermediate function is modeled as modestly increased exposure."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_fluvoxamine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "fluvoxamine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "interactionRiskDelta": 4,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2d6_exposure_context",
+        "patientText": "CYP2D6 poor metabolism may increase exposure for CYP2D6-substrate antidepressants.",
+        "clinicianText": "fluvoxamine has CYP2D6 pathway contribution; poor functional phenotype increases exposure risk in this prototype."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_fluvoxamine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "fluvoxamine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -12,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_response_context",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower exposure for some CYP2D6-substrate antidepressants.",
+        "clinicianText": "fluvoxamine CYP2D6 ultrarapid status is modeled as lower exposure/response uncertainty; actionability varies by drug."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_fluvoxamine_cyp2d6_im_v1",
+      "layer": "pgx",
+      "drug": "fluvoxamine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 8,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "monitor_tolerability_context",
+        "patientText": "CYP2D6 intermediate metabolism creates modest exposure uncertainty.",
+        "clinicianText": "fluvoxamine CYP2D6 intermediate function is modeled as modestly increased exposure."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_venlafaxine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "interactionRiskDelta": 4,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_cyp2d6_exposure_context",
+        "patientText": "CYP2D6 poor metabolism may increase exposure for CYP2D6-substrate antidepressants.",
+        "clinicianText": "venlafaxine has CYP2D6 pathway contribution; poor functional phenotype increases exposure risk in this prototype."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_venlafaxine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -12,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_response_context",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower exposure for some CYP2D6-substrate antidepressants.",
+        "clinicianText": "venlafaxine CYP2D6 ultrarapid status is modeled as lower exposure/response uncertainty; actionability varies by drug."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_venlafaxine_cyp2d6_im_v1",
+      "layer": "pgx",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 8,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "monitor_tolerability_context",
+        "patientText": "CYP2D6 intermediate metabolism creates modest exposure uncertainty.",
+        "clinicianText": "venlafaxine CYP2D6 intermediate function is modeled as modestly increased exposure."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_duloxetine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "interactionRiskDelta": 4,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2d6_exposure_context",
+        "patientText": "CYP2D6 poor metabolism may increase exposure for CYP2D6-substrate antidepressants.",
+        "clinicianText": "duloxetine has CYP2D6 pathway contribution; poor functional phenotype increases exposure risk in this prototype."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_duloxetine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -12,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_response_context",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower exposure for some CYP2D6-substrate antidepressants.",
+        "clinicianText": "duloxetine CYP2D6 ultrarapid status is modeled as lower exposure/response uncertainty; actionability varies by drug."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_duloxetine_cyp2d6_im_v1",
+      "layer": "pgx",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 8,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "monitor_tolerability_context",
+        "patientText": "CYP2D6 intermediate metabolism creates modest exposure uncertainty.",
+        "clinicianText": "duloxetine CYP2D6 intermediate function is modeled as modestly increased exposure."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_vortioxetine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "vortioxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "interactionRiskDelta": 4,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_cyp2d6_exposure_context",
+        "patientText": "CYP2D6 poor metabolism may increase exposure for CYP2D6-substrate antidepressants.",
+        "clinicianText": "vortioxetine has CYP2D6 pathway contribution; poor functional phenotype increases exposure risk in this prototype."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_vortioxetine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "vortioxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -12,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_response_context",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower exposure for some CYP2D6-substrate antidepressants.",
+        "clinicianText": "vortioxetine CYP2D6 ultrarapid status is modeled as lower exposure/response uncertainty; actionability varies by drug."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_vortioxetine_cyp2d6_im_v1",
+      "layer": "pgx",
+      "drug": "vortioxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 8,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "monitor_tolerability_context",
+        "patientText": "CYP2D6 intermediate metabolism creates modest exposure uncertainty.",
+        "clinicianText": "vortioxetine CYP2D6 intermediate function is modeled as modestly increased exposure."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_mirtazapine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "interactionRiskDelta": 4,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2d6_exposure_context",
+        "patientText": "CYP2D6 poor metabolism may increase exposure for CYP2D6-substrate antidepressants.",
+        "clinicianText": "mirtazapine has CYP2D6 pathway contribution; poor functional phenotype increases exposure risk in this prototype."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_mirtazapine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -12,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_response_context",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower exposure for some CYP2D6-substrate antidepressants.",
+        "clinicianText": "mirtazapine CYP2D6 ultrarapid status is modeled as lower exposure/response uncertainty; actionability varies by drug."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 metabolism",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_mirtazapine_cyp2d6_im_v1",
+      "layer": "pgx",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 8,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "monitor_tolerability_context",
+        "patientText": "CYP2D6 intermediate metabolism creates modest exposure uncertainty.",
+        "clinicianText": "mirtazapine CYP2D6 intermediate function is modeled as modestly increased exposure."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 metabolism",
+        "expectedEffect": "modestly higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_amitriptyline_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -34,
+        "exposureRiskDelta": 42,
+        "clinicalSafetyDelta": -10,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_exposure",
+        "patientText": "CYP2D6 poor metabolism may substantially increase TCA exposure in this prototype.",
+        "clinicianText": "Reduced CYP2D6 clearance for TCAs is a high-priority PGx review item; consider therapeutic drug monitoring/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_amitriptyline_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "efficacyRiskDelta": 38,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_response",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower TCA exposure and response probability.",
+        "clinicianText": "CYP2D6 ultrarapid status may produce subtherapeutic TCA exposure; clinical review and TDM context are important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_nortriptyline_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -34,
+        "exposureRiskDelta": 42,
+        "clinicalSafetyDelta": -10,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_exposure",
+        "patientText": "CYP2D6 poor metabolism may substantially increase TCA exposure in this prototype.",
+        "clinicianText": "Reduced CYP2D6 clearance for TCAs is a high-priority PGx review item; consider therapeutic drug monitoring/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_nortriptyline_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "efficacyRiskDelta": 38,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_response",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower TCA exposure and response probability.",
+        "clinicianText": "CYP2D6 ultrarapid status may produce subtherapeutic TCA exposure; clinical review and TDM context are important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_imipramine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -34,
+        "exposureRiskDelta": 42,
+        "clinicalSafetyDelta": -10,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_exposure",
+        "patientText": "CYP2D6 poor metabolism may substantially increase TCA exposure in this prototype.",
+        "clinicianText": "Reduced CYP2D6 clearance for TCAs is a high-priority PGx review item; consider therapeutic drug monitoring/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_imipramine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "efficacyRiskDelta": 38,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_response",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower TCA exposure and response probability.",
+        "clinicianText": "CYP2D6 ultrarapid status may produce subtherapeutic TCA exposure; clinical review and TDM context are important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_clomipramine_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -34,
+        "exposureRiskDelta": 42,
+        "clinicalSafetyDelta": -10,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_exposure",
+        "patientText": "CYP2D6 poor metabolism may substantially increase TCA exposure in this prototype.",
+        "clinicianText": "Reduced CYP2D6 clearance for TCAs is a high-priority PGx review item; consider therapeutic drug monitoring/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_clomipramine_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "efficacyRiskDelta": 38,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_response",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower TCA exposure and response probability.",
+        "clinicianText": "CYP2D6 ultrarapid status may produce subtherapeutic TCA exposure; clinical review and TDM context are important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_doxepin_cyp2d6_pm_v1",
+      "layer": "pgx",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -34,
+        "exposureRiskDelta": 42,
+        "clinicalSafetyDelta": -10,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_exposure",
+        "patientText": "CYP2D6 poor metabolism may substantially increase TCA exposure in this prototype.",
+        "clinicianText": "Reduced CYP2D6 clearance for TCAs is a high-priority PGx review item; consider therapeutic drug monitoring/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_doxepin_cyp2d6_um_v1",
+      "layer": "pgx",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "efficacyRiskDelta": 38,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "clinical_review_tca_response",
+        "patientText": "CYP2D6 ultrarapid metabolism may lower TCA exposure and response probability.",
+        "clinicianText": "CYP2D6 ultrarapid status may produce subtherapeutic TCA exposure; clinical review and TDM context are important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2D6 clearance of TCA active drug",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_amitriptyline_cyp2c19_pm_v1",
+      "layer": "pgx",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "exposureRiskDelta": 28,
+        "clinicalSafetyDelta": -8,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "clinical_review_tca_cyp2c19_exposure",
+        "patientText": "CYP2C19 poor metabolism may increase tertiary TCA exposure.",
+        "clinicianText": "Reduced CYP2C19 metabolism can alter tertiary TCA parent/metabolite balance and exposure; review drug-specific context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "higher parent-drug exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_amitriptyline_cyp2c19_um_v1",
+      "layer": "pgx",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "clinical_review_tca_cyp2c19_response",
+        "patientText": "CYP2C19 rapid or ultrarapid metabolism may alter tertiary TCA exposure.",
+        "clinicianText": "Increased CYP2C19 metabolism can shift TCA exposure profile; review TDM/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "altered exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_imipramine_cyp2c19_pm_v1",
+      "layer": "pgx",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "exposureRiskDelta": 28,
+        "clinicalSafetyDelta": -8,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "clinical_review_tca_cyp2c19_exposure",
+        "patientText": "CYP2C19 poor metabolism may increase tertiary TCA exposure.",
+        "clinicianText": "Reduced CYP2C19 metabolism can alter tertiary TCA parent/metabolite balance and exposure; review drug-specific context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "higher parent-drug exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_imipramine_cyp2c19_um_v1",
+      "layer": "pgx",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "clinical_review_tca_cyp2c19_response",
+        "patientText": "CYP2C19 rapid or ultrarapid metabolism may alter tertiary TCA exposure.",
+        "clinicianText": "Increased CYP2C19 metabolism can shift TCA exposure profile; review TDM/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "altered exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_clomipramine_cyp2c19_pm_v1",
+      "layer": "pgx",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "exposureRiskDelta": 28,
+        "clinicalSafetyDelta": -8,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "clinical_review_tca_cyp2c19_exposure",
+        "patientText": "CYP2C19 poor metabolism may increase tertiary TCA exposure.",
+        "clinicianText": "Reduced CYP2C19 metabolism can alter tertiary TCA parent/metabolite balance and exposure; review drug-specific context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "higher parent-drug exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_clomipramine_cyp2c19_um_v1",
+      "layer": "pgx",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "clinical_review_tca_cyp2c19_response",
+        "patientText": "CYP2C19 rapid or ultrarapid metabolism may alter tertiary TCA exposure.",
+        "clinicianText": "Increased CYP2C19 metabolism can shift TCA exposure profile; review TDM/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "altered exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_doxepin_cyp2c19_pm_v1",
+      "layer": "pgx",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "exposureRiskDelta": 28,
+        "clinicalSafetyDelta": -8,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "clinical_review_tca_cyp2c19_exposure",
+        "patientText": "CYP2C19 poor metabolism may increase tertiary TCA exposure.",
+        "clinicianText": "Reduced CYP2C19 metabolism can alter tertiary TCA parent/metabolite balance and exposure; review drug-specific context."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "higher parent-drug exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_doxepin_cyp2c19_um_v1",
+      "layer": "pgx",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "efficacyRiskDelta": 18,
+        "evidenceConfidenceDelta": 7
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "clinical_review_tca_cyp2c19_response",
+        "patientText": "CYP2C19 rapid or ultrarapid metabolism may alter tertiary TCA exposure.",
+        "clinicianText": "Increased CYP2C19 metabolism can shift TCA exposure profile; review TDM/dose context under clinician oversight."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Increased CYP2C19 metabolism of tertiary TCA",
+        "expectedEffect": "altered exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_bupropion_cyp2b6_poor_v1",
+      "layer": "pgx",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2B6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -10,
+        "exposureRiskDelta": 12,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2b6_context",
+        "patientText": "CYP2B6 poor metabolism may affect bupropion exposure in this prototype, but evidence is lower confidence here.",
+        "clinicianText": "CYP2B6 is the dominant modeled bupropion pathway; clinical actionability is intentionally conservative."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "low"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2B6 metabolism",
+        "expectedEffect": "higher bupropion/hydroxybupropion exposure uncertainty",
+        "riskType": "exposure_uncertainty"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "pgx_bupropion_cyp2b6_intermediate_v1",
+      "layer": "pgx",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2B6",
+            "phenotypeIn": [
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -5,
+        "exposureRiskDelta": 6,
+        "evidenceConfidenceDelta": 1
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "review_cyp2b6_context",
+        "patientText": "CYP2B6 intermediate metabolism creates modest exposure uncertainty for bupropion.",
+        "clinicianText": "CYP2B6 is modeled as relevant but lower-actionability than hard safety context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "low"
+      },
+      "explainability": {
+        "mechanism": "Reduced CYP2B6 metabolism",
+        "expectedEffect": "modestly higher exposure uncertainty",
+        "riskType": "exposure_uncertainty"
+      },
+      "last_reviewed": "2026-05-14"
+    }
+  ]
+}

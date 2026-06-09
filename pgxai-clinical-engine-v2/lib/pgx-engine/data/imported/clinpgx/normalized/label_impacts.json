@@ -1,0 +1,51 @@
+{
+  "impacts": [
+    {
+      "id": "clinpgx_citalopram_cyp2c19_poor_fixture_label_citalopram_cyp2c19_pm",
+      "sourceSystem": "clinpgx",
+      "sourceObjectType": "drug_label",
+      "sourceId": "fixture-label-citalopram-cyp2c19-pm",
+      "sourceName": "Regulatory-label-style citalopram CYP2C19 annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/label",
+      "drugId": "citalopram",
+      "drugName": "Citalopram",
+      "gene": "CYP2C19",
+      "phenotype": "poor",
+      "geneRelevance": "primary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "high",
+      "recommendationText": "Label-style source data associates CYP2C19 poor metabolizer status with increased citalopram exposure; this prototype treats it as a review signal.",
+      "sourceEvidenceLevel": "label",
+      "confidence": "high",
+      "importedAt": "2026-05-15T13:30:10.986Z",
+      "requiresHumanReview": false,
+      "reviewNotes": []
+    },
+    {
+      "id": "clinpgx_vortioxetine_cyp2d6_poor_fixture_label_vortioxetine_cyp2d6_pm",
+      "sourceSystem": "clinpgx",
+      "sourceObjectType": "drug_label",
+      "sourceId": "fixture-label-vortioxetine-cyp2d6-pm",
+      "sourceName": "Regulatory-label-style vortioxetine CYP2D6 annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/label",
+      "drugId": "vortioxetine",
+      "drugName": "Vortioxetine",
+      "gene": "CYP2D6",
+      "phenotype": "poor",
+      "geneRelevance": "primary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "high",
+      "recommendationText": "Label-style source data associates CYP2D6 poor metabolizer status with higher modeled vortioxetine exposure in this prototype.",
+      "sourceEvidenceLevel": "label",
+      "confidence": "high",
+      "importedAt": "2026-05-15T13:30:10.986Z",
+      "requiresHumanReview": false,
+      "reviewNotes": []
+    }
+  ],
+  "skipped": []
+}

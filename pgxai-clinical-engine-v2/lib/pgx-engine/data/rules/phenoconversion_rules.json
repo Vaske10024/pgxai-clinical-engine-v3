@@ -1,0 +1,123 @@
+{
+  "version": "2.0.0",
+  "rules": [
+    {
+      "rule_id": "phenoconversion_cyp2d6_strong_inhibitor_v1",
+      "layer": "phenoconversion",
+      "affected_gene": "CYP2D6",
+      "conditions": {
+        "all": [
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "interactionRiskDelta": 18,
+        "metabolismFitDelta": -8,
+        "evidenceConfidenceDelta": 2,
+        "convert": {
+          "normal": "intermediate",
+          "intermediate": "poor",
+          "ultrarapid": "normal",
+          "rapid": "normal"
+        }
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "model_functional_cyp2d6_reduction",
+        "patientText": "A strong CYP2D6 inhibitor in the medication list may reduce functional CYP2D6 activity.",
+        "clinicianText": "Strong CYP2D6 inhibition is modeled as phenotype phenoconversion for CYP2D6-substrate antidepressants."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 enzyme inhibition",
+        "expectedEffect": "functional CYP2D6 activity reduced",
+        "riskType": "phenoconversion"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "phenoconversion_cyp2d6_moderate_inhibitor_v1",
+      "layer": "phenoconversion",
+      "affected_gene": "CYP2D6",
+      "conditions": {
+        "all": [
+          {
+            "medicationCategory": "cyp2d6_moderate_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "interactionRiskDelta": 9,
+        "metabolismFitDelta": -4,
+        "convert": {
+          "normal": "intermediate",
+          "ultrarapid": "rapid"
+        }
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "model_partial_cyp2d6_reduction",
+        "patientText": "A moderate CYP2D6 inhibitor may partially reduce functional CYP2D6 activity.",
+        "clinicianText": "Moderate CYP2D6 inhibition is modeled with smaller effect than strong inhibition."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 enzyme inhibition",
+        "expectedEffect": "partial functional CYP2D6 reduction",
+        "riskType": "phenoconversion"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "phenoconversion_cyp2c19_inhibitor_v1",
+      "layer": "phenoconversion",
+      "affected_gene": "CYP2C19",
+      "conditions": {
+        "all": [
+          {
+            "medicationCategory": "cyp2c19_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "interactionRiskDelta": 8,
+        "metabolismFitDelta": -3,
+        "convert": {
+          "normal": "intermediate",
+          "rapid": "normal",
+          "ultrarapid": "rapid"
+        }
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "model_cyp2c19_reduction",
+        "patientText": "A CYP2C19 inhibitor may reduce functional CYP2C19 activity.",
+        "clinicianText": "CYP2C19 inhibition is modeled as a modest functional phenotype modifier."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2C19 enzyme inhibition",
+        "expectedEffect": "functional CYP2C19 activity reduced",
+        "riskType": "phenoconversion"
+      },
+      "last_reviewed": "2026-05-14"
+    }
+  ]
+}

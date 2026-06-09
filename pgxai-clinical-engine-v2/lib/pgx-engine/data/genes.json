@@ -1,0 +1,100 @@
+{
+  "version": "2.0.0",
+  "phenotypes": [
+    "poor",
+    "intermediate",
+    "normal",
+    "rapid",
+    "ultrarapid",
+    "indeterminate",
+    "unknown"
+  ],
+  "genes": [
+    {
+      "gene": "CYP2D6",
+      "displayName": "CYP2D6",
+      "supportsDiplotypeResolution": true,
+      "phenotypeMethod": "activity_score",
+      "criticalForDrugs": [
+        "paroxetine",
+        "venlafaxine",
+        "vortioxetine",
+        "amitriptyline",
+        "nortriptyline",
+        "imipramine",
+        "clomipramine",
+        "doxepin"
+      ],
+      "notes": "Supports copy-number examples such as *1xN/*1 in a simplified way."
+    },
+    {
+      "gene": "CYP2C19",
+      "displayName": "CYP2C19",
+      "supportsDiplotypeResolution": true,
+      "phenotypeMethod": "function_pair",
+      "criticalForDrugs": [
+        "citalopram",
+        "escitalopram",
+        "sertraline",
+        "amitriptyline",
+        "imipramine",
+        "clomipramine",
+        "doxepin"
+      ],
+      "notes": "*2/*17 is modeled conservatively as intermediate with a warning because no-function and increased-function alleles coexist."
+    },
+    {
+      "gene": "CYP2B6",
+      "displayName": "CYP2B6",
+      "supportsDiplotypeResolution": true,
+      "phenotypeMethod": "simplified_activity",
+      "criticalForDrugs": [
+        "bupropion",
+        "sertraline"
+      ],
+      "notes": "Optional simplified CYP2B6 support for common alleles; use as lower-confidence pathway information."
+    },
+    {
+      "gene": "CYP1A2",
+      "displayName": "CYP1A2",
+      "supportsDiplotypeResolution": false,
+      "phenotypeMethod": "not_modeled",
+      "criticalForDrugs": [
+        "duloxetine",
+        "fluvoxamine",
+        "mirtazapine"
+      ],
+      "notes": "Pathway weight only; genotype not resolved in this prototype."
+    },
+    {
+      "gene": "CYP3A4",
+      "displayName": "CYP3A4",
+      "supportsDiplotypeResolution": false,
+      "phenotypeMethod": "not_modeled",
+      "criticalForDrugs": [
+        "trazodone",
+        "mirtazapine"
+      ],
+      "notes": "Pathway weight only; genotype not resolved in this prototype."
+    },
+    {
+      "gene": "CYP3A5",
+      "displayName": "CYP3A5",
+      "supportsDiplotypeResolution": false,
+      "phenotypeMethod": "not_modeled",
+      "criticalForDrugs": [],
+      "notes": "Placeholder for future pathway modeling."
+    },
+    {
+      "gene": "CYP2C9",
+      "displayName": "CYP2C9",
+      "supportsDiplotypeResolution": false,
+      "phenotypeMethod": "not_modeled",
+      "criticalForDrugs": [
+        "fluoxetine",
+        "vortioxetine"
+      ],
+      "notes": "Pathway weight only; genotype not resolved in this prototype."
+    }
+  ]
+}

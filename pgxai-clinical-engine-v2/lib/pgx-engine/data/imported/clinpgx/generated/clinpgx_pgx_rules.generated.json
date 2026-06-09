@@ -1,0 +1,1124 @@
+{
+  "version": "generated-1",
+  "generatedAt": "2026-05-15T13:30:11.096Z",
+  "rules": [
+    {
+      "rule_id": "clinpgx_amitriptyline_cyp2c19_poor_guideline_high_fixture_cpic_tca_cyp2c19_amitriptyline_pm",
+      "layer": "pgx",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "exposureRiskDelta": 18,
+        "efficacyRiskDelta": 18,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -5,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 poor metabolizer status contributed a source-backed PGx review signal for Amitriptyline in this educational prototype.",
+        "clinicianText": "CYP2C19 poor metabolizer status may alter modeled amitriptyline pathway balance and requires clinician interpretation. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "altered CYP2C19-associated metabolite balance",
+        "expectedEffect": "altered metabolite balance",
+        "riskType": "metabolite_balance"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-tca-cyp2c19-amitriptyline-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style tricyclic antidepressant guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "altered_metabolite_balance",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_amitriptyline_cyp2c19_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_amitriptyline_cyp2d6_poor_guideline_high_fixture_cpic_tca_cyp2d6_amitriptyline_pm",
+      "layer": "pgx",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -32,
+        "exposureRiskDelta": 40,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Amitriptyline in this educational prototype.",
+        "clinicianText": "CYP2D6 poor metabolizer status may increase modeled amitriptyline exposure and requires clinician interpretation in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-tca-cyp2d6-amitriptyline-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style tricyclic antidepressant guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_amitriptyline_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_bupropion_cyp2b6_poor_clinical_annotation_fixture_clinical_bupropion_cyp2b6_pm",
+      "layer": "pgx",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2B6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -16,
+        "exposureRiskDelta": 12,
+        "efficacyRiskDelta": 12,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -5,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "pgx_review",
+        "patientText": "CYP2B6 poor metabolizer status contributed a source-backed PGx review signal for Bupropion in this educational prototype.",
+        "clinicianText": "CYP2B6 poor metabolizer status may alter modeled bupropion metabolite balance; confidence is limited and clinician interpretation is required. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_clinical_annotation",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "altered CYP2B6-associated activation pathway",
+        "expectedEffect": "altered metabolite balance",
+        "riskType": "metabolite_balance"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-clinical-bupropion-cyp2b6-pm",
+      "sourceObjectType": "clinical_annotation",
+      "sourceObjectName": "Clinical annotation for bupropion and CYP2B6",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "sourceEvidenceLevel": "clinical_annotation",
+      "sourceImpactMagnitude": "moderate",
+      "sourceImpactDirection": "altered_metabolite_balance",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_bupropion_cyp2b6_poor_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_citalopram_cyp2c19_poor_guideline_high_fixture_cpic_sri_cyp2c19_citalopram_pm",
+      "layer": "pgx",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -32,
+        "exposureRiskDelta": 40,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 poor metabolizer status contributed a source-backed PGx review signal for Citalopram in this educational prototype.",
+        "clinicianText": "Reduced CYP2C19 function may increase citalopram exposure and may warrant clinical review in an educational decision-support workflow. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2C19-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2c19-citalopram-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "conflictGroup": "pgx|citalopram|CYP2C19|poor",
+      "importedDuplicateRuleIds": [
+        "clinpgx_citalopram_cyp2c19_poor_label_fixture_label_citalopram_cyp2c19_pm"
+      ],
+      "supersedesLocalRuleIds": [
+        "pgx_citalopram_cyp2c19_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_citalopram_cyp2c19_rapid_guideline_moderate_fixture_cpic_sri_cyp2c19_citalopram_rapid",
+      "layer": "pgx",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "rapid",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 0,
+        "efficacyRiskDelta": 22,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -3,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 rapid metabolizer status contributed a source-backed PGx review signal for Citalopram in this educational prototype.",
+        "clinicianText": "Rapid CYP2C19 function may lower modeled citalopram exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_guideline_moderate",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "increased CYP2C19-mediated clearance",
+        "expectedEffect": "lower exposure",
+        "riskType": "efficacy_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2c19-citalopram-rapid",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_moderate",
+      "sourceImpactMagnitude": "moderate",
+      "sourceImpactDirection": "lower_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15"
+    },
+    {
+      "rule_id": "clinpgx_citalopram_cyp2c19_ultrarapid_guideline_high_fixture_cpic_sri_cyp2c19_citalopram_um",
+      "layer": "pgx",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "ultrarapid",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "exposureRiskDelta": 0,
+        "efficacyRiskDelta": 35,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -3,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 ultrarapid metabolizer status contributed a source-backed PGx review signal for Citalopram in this educational prototype.",
+        "clinicianText": "Increased CYP2C19 function may lower modeled citalopram exposure in this prototype and may warrant clinical review. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "increased CYP2C19-mediated clearance",
+        "expectedEffect": "lower exposure",
+        "riskType": "efficacy_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2c19-citalopram-um",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "lower_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_citalopram_cyp2c19_um_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_duloxetine_cyp2d6_poor_clinical_annotation_fixture_clinical_duloxetine_cyp2d6_pm",
+      "layer": "pgx",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -20,
+        "exposureRiskDelta": 25,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Duloxetine in this educational prototype.",
+        "clinicianText": "CYP2D6 poor metabolizer status may increase modeled duloxetine exposure, with limited confidence in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_clinical_annotation",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-clinical-duloxetine-cyp2d6-pm",
+      "sourceObjectType": "clinical_annotation",
+      "sourceObjectName": "Clinical annotation for duloxetine and CYP2D6",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "sourceEvidenceLevel": "clinical_annotation",
+      "sourceImpactMagnitude": "moderate",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_duloxetine_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_escitalopram_cyp2c19_poor_guideline_high_fixture_cpic_sri_cyp2c19_escitalopram_pm",
+      "layer": "pgx",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -32,
+        "exposureRiskDelta": 40,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 poor metabolizer status contributed a source-backed PGx review signal for Escitalopram in this educational prototype.",
+        "clinicianText": "Reduced CYP2C19 function may increase escitalopram exposure in this prototype and may warrant clinical review. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2C19-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2c19-escitalopram-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_escitalopram_cyp2c19_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_escitalopram_cyp2c19_ultrarapid_guideline_high_fixture_cpic_sri_cyp2c19_escitalopram_um",
+      "layer": "pgx",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "ultrarapid",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -28,
+        "exposureRiskDelta": 0,
+        "efficacyRiskDelta": 35,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -3,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 ultrarapid metabolizer status contributed a source-backed PGx review signal for Escitalopram in this educational prototype.",
+        "clinicianText": "Increased CYP2C19 function may lower modeled escitalopram exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "increased CYP2C19-mediated clearance",
+        "expectedEffect": "lower exposure",
+        "riskType": "efficacy_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2c19-escitalopram-um",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "lower_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_escitalopram_cyp2c19_um_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_fluoxetine_cyp2d6_poor_clinical_annotation_fixture_clinical_fluoxetine_cyp2d6_pm",
+      "layer": "pgx",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -20,
+        "exposureRiskDelta": 25,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Fluoxetine in this educational prototype.",
+        "clinicianText": "CYP2D6 poor metabolizer status may increase modeled fluoxetine exposure, with limited confidence in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_clinical_annotation",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-clinical-fluoxetine-cyp2d6-pm",
+      "sourceObjectType": "clinical_annotation",
+      "sourceObjectName": "Clinical annotation for fluoxetine and CYP2D6",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "sourceEvidenceLevel": "clinical_annotation",
+      "sourceImpactMagnitude": "moderate",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_fluoxetine_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_fluvoxamine_cyp2d6_poor_pathway_fixture_pathway_fluvoxamine_cyp2d6",
+      "layer": "pgx",
+      "drug": "fluvoxamine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -8,
+        "exposureRiskDelta": 10,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": null,
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Fluvoxamine in this educational prototype. This generated rule requires human review before use outside educational testing.",
+        "clinicianText": "Pathway-style source data suggests CYP2D6 may contribute to fluvoxamine metabolism; this is modeled as a limited-confidence review signal. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "clinpgx_pathway",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "low"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-pathway-fluvoxamine-cyp2d6",
+      "sourceObjectType": "pathway",
+      "sourceObjectName": "Pathway-style fluvoxamine CYP2D6 annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/pathway",
+      "sourceEvidenceLevel": "pathway",
+      "sourceImpactMagnitude": "low",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": true,
+      "reviewNotes": [
+        "Evidence tier is low or uncertain; human review recommended before using outside prototype evaluation."
+      ],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_fluvoxamine_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_imipramine_cyp2c19_poor_guideline_high_fixture_cpic_tca_cyp2c19_imipramine_pm",
+      "layer": "pgx",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "exposureRiskDelta": 18,
+        "efficacyRiskDelta": 18,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -5,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 poor metabolizer status contributed a source-backed PGx review signal for Imipramine in this educational prototype.",
+        "clinicianText": "CYP2C19 poor metabolizer status may alter modeled imipramine pathway balance and requires clinician interpretation. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "altered CYP2C19-associated metabolite balance",
+        "expectedEffect": "altered metabolite balance",
+        "riskType": "metabolite_balance"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-tca-cyp2c19-imipramine-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style tricyclic antidepressant guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "altered_metabolite_balance",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_imipramine_cyp2c19_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_imipramine_cyp2d6_poor_guideline_high_fixture_cpic_tca_cyp2d6_imipramine_pm",
+      "layer": "pgx",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -32,
+        "exposureRiskDelta": 40,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Imipramine in this educational prototype.",
+        "clinicianText": "CYP2D6 poor metabolizer status may increase modeled imipramine exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-tca-cyp2d6-imipramine-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style tricyclic antidepressant guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_imipramine_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_mirtazapine_cyp2d6_poor_pathway_fixture_pathway_mirtazapine_cyp2d6",
+      "layer": "pgx",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -8,
+        "exposureRiskDelta": 10,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 2
+      },
+      "recommendation": {
+        "bucketImpact": null,
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Mirtazapine in this educational prototype. This generated rule requires human review before use outside educational testing.",
+        "clinicianText": "Pathway-style source data suggests CYP2D6 may contribute to mirtazapine metabolism; this is modeled as a low-confidence review signal. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "clinpgx_pathway",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "low"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-pathway-mirtazapine-cyp2d6",
+      "sourceObjectType": "pathway",
+      "sourceObjectName": "Pathway-style mirtazapine CYP2D6 annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/pathway",
+      "sourceEvidenceLevel": "pathway",
+      "sourceImpactMagnitude": "low",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": true,
+      "reviewNotes": [
+        "Evidence tier is low or uncertain; human review recommended before using outside prototype evaluation."
+      ],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_mirtazapine_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_nortriptyline_cyp2d6_poor_guideline_high_fixture_cpic_tca_cyp2d6_nortriptyline_pm",
+      "layer": "pgx",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -32,
+        "exposureRiskDelta": 40,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Nortriptyline in this educational prototype.",
+        "clinicianText": "CYP2D6 poor metabolizer status may increase modeled nortriptyline exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_guideline_high",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-tca-cyp2d6-nortriptyline-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style tricyclic antidepressant guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_high",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_nortriptyline_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_paroxetine_cyp2d6_poor_clinical_annotation_fixture_clinical_paroxetine_cyp2d6_pm",
+      "layer": "pgx",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -32,
+        "exposureRiskDelta": 40,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Paroxetine in this educational prototype.",
+        "clinicianText": "CYP2D6 poor metabolizer status may increase modeled paroxetine exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_clinical_annotation",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-clinical-paroxetine-cyp2d6-pm",
+      "sourceObjectType": "clinical_annotation",
+      "sourceObjectName": "Clinical annotation for paroxetine and CYP2D6",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "sourceEvidenceLevel": "clinical_annotation",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_paroxetine_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_sertraline_cyp2b6_poor_guideline_moderate_fixture_cpic_sri_cyp2b6_sertraline_pm",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2B6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -20,
+        "exposureRiskDelta": 25,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "pgx_review",
+        "patientText": "CYP2B6 poor metabolizer status contributed a source-backed PGx review signal for Sertraline in this educational prototype.",
+        "clinicianText": "Reduced CYP2B6 function may increase modeled sertraline exposure; confidence is limited because this is fixture-derived import data. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_guideline_moderate",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2B6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2b6-sertraline-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_moderate",
+      "sourceImpactMagnitude": "moderate",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_sertraline_cyp2b6_poor_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_sertraline_cyp2c19_poor_guideline_moderate_fixture_cpic_sri_cyp2c19_sertraline_pm",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -20,
+        "exposureRiskDelta": 25,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 poor metabolizer status contributed a source-backed PGx review signal for Sertraline in this educational prototype.",
+        "clinicianText": "Reduced CYP2C19 function may increase modeled sertraline exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_guideline_moderate",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2C19-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2c19-sertraline-pm",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_moderate",
+      "sourceImpactMagnitude": "moderate",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_sertraline_cyp2c19_poor_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_sertraline_cyp2c19_ultrarapid_guideline_moderate_fixture_cpic_sri_cyp2c19_sertraline_um",
+      "layer": "pgx",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotype": "ultrarapid",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 0,
+        "efficacyRiskDelta": 22,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -3,
+        "evidenceConfidenceDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "pgx_review",
+        "patientText": "CYP2C19 ultrarapid metabolizer status contributed a source-backed PGx review signal for Sertraline in this educational prototype.",
+        "clinicianText": "Increased CYP2C19 function may lower modeled sertraline exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_guideline_moderate",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "increased CYP2C19-mediated clearance",
+        "expectedEffect": "lower exposure",
+        "riskType": "efficacy_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-cpic-sri-cyp2c19-sertraline-um",
+      "sourceObjectType": "guideline_annotation",
+      "sourceObjectName": "CPIC-style serotonin reuptake inhibitor guideline annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/guidelineAnnotation",
+      "sourceEvidenceLevel": "guideline_moderate",
+      "sourceImpactMagnitude": "moderate",
+      "sourceImpactDirection": "lower_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_sertraline_cyp2c19_ultrarapid_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_venlafaxine_cyp2d6_poor_clinical_annotation_fixture_clinical_venlafaxine_cyp2d6_pm",
+      "layer": "pgx",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -24,
+        "exposureRiskDelta": 18,
+        "efficacyRiskDelta": 18,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -5,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Venlafaxine in this educational prototype.",
+        "clinicianText": "CYP2D6 poor metabolizer status may alter modeled venlafaxine to active-metabolite balance and requires clinician interpretation. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "clinpgx_clinical_annotation",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "altered CYP2D6-associated metabolite balance",
+        "expectedEffect": "altered metabolite balance",
+        "riskType": "metabolite_balance"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-clinical-venlafaxine-cyp2d6-pm",
+      "sourceObjectType": "clinical_annotation",
+      "sourceObjectName": "Clinical annotation for venlafaxine and CYP2D6",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "sourceEvidenceLevel": "clinical_annotation",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "altered_metabolite_balance",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_venlafaxine_cyp2d6_pm_v1"
+      ]
+    },
+    {
+      "rule_id": "clinpgx_vortioxetine_cyp2d6_poor_label_fixture_label_vortioxetine_cyp2d6_pm",
+      "layer": "pgx",
+      "drug": "vortioxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotype": "poor",
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -32,
+        "exposureRiskDelta": 40,
+        "efficacyRiskDelta": 0,
+        "interactionRiskDelta": 0,
+        "clinicalSafetyDelta": -6,
+        "evidenceConfidenceDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "pgx_review",
+        "patientText": "CYP2D6 poor metabolizer status contributed a source-backed PGx review signal for Vortioxetine in this educational prototype.",
+        "clinicianText": "Label-style source data associates CYP2D6 poor metabolizer status with higher modeled vortioxetine exposure in this prototype. Converted through PGxAI scoring policy; numeric deltas are app-specific, not direct ClinPGx recommendations."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "clinpgx_label",
+        "source_version": "fixture-2026-05-15",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "reduced CYP2D6-mediated clearance",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "generatedFrom": "clinpgx",
+      "sourceObjectId": "fixture-label-vortioxetine-cyp2d6-pm",
+      "sourceObjectType": "drug_label",
+      "sourceObjectName": "Regulatory-label-style vortioxetine CYP2D6 annotation",
+      "sourceObjectUrl": "https://api.pharmgkb.org/data/label",
+      "sourceEvidenceLevel": "label",
+      "sourceImpactMagnitude": "high",
+      "sourceImpactDirection": "higher_exposure",
+      "requiresHumanReview": false,
+      "reviewNotes": [],
+      "last_reviewed": "2026-05-15",
+      "supersedesLocalRuleIds": [
+        "pgx_vortioxetine_cyp2d6_pm_v1"
+      ]
+    }
+  ]
+}

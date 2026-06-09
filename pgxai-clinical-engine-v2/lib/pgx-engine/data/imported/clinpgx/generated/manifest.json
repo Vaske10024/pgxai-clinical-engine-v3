@@ -1,0 +1,45 @@
+{
+  "source": "ClinPGx / PharmGKB / CPIC",
+  "syncedAt": "2026-05-15T13:30:10.585Z",
+  "apiBase": "https://api.pharmgkb.org",
+  "dataLicense": "CC BY-SA 4.0",
+  "rateLimit": "respect public API limits",
+  "mode": "fixtures",
+  "fetchModes": {
+    "guidelineAnnotations": "fixture",
+    "clinicalAnnotations": "fixture",
+    "labelAnnotations": "fixture",
+    "pathways": "fixture"
+  },
+  "objectsImported": {
+    "guidelineAnnotations": 13,
+    "clinicalAnnotations": 5,
+    "labelAnnotations": 2,
+    "pathways": 2,
+    "chemicals": 0,
+    "genes": 0
+  },
+  "normalizedImpacts": 22,
+  "generatedRules": 21,
+  "generatedRulesRequiringReview": 2,
+  "antidepressantDrugIds": [
+    "citalopram",
+    "escitalopram",
+    "sertraline",
+    "fluoxetine",
+    "fluvoxamine",
+    "paroxetine",
+    "venlafaxine",
+    "duloxetine",
+    "desvenlafaxine",
+    "amitriptyline",
+    "nortriptyline",
+    "imipramine",
+    "clomipramine",
+    "doxepin",
+    "bupropion",
+    "mirtazapine",
+    "vortioxetine",
+    "trazodone"
+  ]
+}

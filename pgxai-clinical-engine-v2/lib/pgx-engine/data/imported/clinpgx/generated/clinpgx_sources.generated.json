@@ -1,0 +1,61 @@
+{
+  "version": "generated-1",
+  "generatedAt": "2026-05-15T13:30:11.096Z",
+  "sources": [
+    {
+      "source_id": "clinpgx_clinical_annotation",
+      "name": "ClinPGx / PharmGKB clinical annotation import",
+      "organization": "ClinPGx / CPIC / PharmGKB",
+      "source_type": "clinical_annotation",
+      "version": "imported-2026-05-15",
+      "evidence_tier": "clinical_annotation",
+      "last_reviewed": "2026-05-15",
+      "url": "https://api.pharmgkb.org",
+      "notes": "Imported from structured ClinPGx / PharmGKB style source data and converted through PGxAI scoring policy. Score deltas are app-specific."
+    },
+    {
+      "source_id": "clinpgx_guideline_high",
+      "name": "ClinPGx / CPIC-style high-confidence guideline annotation import",
+      "organization": "ClinPGx / CPIC / PharmGKB",
+      "source_type": "guideline",
+      "version": "imported-2026-05-15",
+      "evidence_tier": "guideline_high",
+      "last_reviewed": "2026-05-15",
+      "url": "https://api.pharmgkb.org",
+      "notes": "Imported from structured ClinPGx / PharmGKB style source data and converted through PGxAI scoring policy. Score deltas are app-specific."
+    },
+    {
+      "source_id": "clinpgx_guideline_moderate",
+      "name": "ClinPGx / CPIC-style moderate-confidence guideline annotation import",
+      "organization": "ClinPGx / CPIC / PharmGKB",
+      "source_type": "guideline",
+      "version": "imported-2026-05-15",
+      "evidence_tier": "guideline_moderate",
+      "last_reviewed": "2026-05-15",
+      "url": "https://api.pharmgkb.org",
+      "notes": "Imported from structured ClinPGx / PharmGKB style source data and converted through PGxAI scoring policy. Score deltas are app-specific."
+    },
+    {
+      "source_id": "clinpgx_label",
+      "name": "ClinPGx / PharmGKB drug label annotation import",
+      "organization": "ClinPGx / CPIC / PharmGKB",
+      "source_type": "regulatory_label",
+      "version": "imported-2026-05-15",
+      "evidence_tier": "label",
+      "last_reviewed": "2026-05-15",
+      "url": "https://api.pharmgkb.org",
+      "notes": "Imported from structured ClinPGx / PharmGKB style source data and converted through PGxAI scoring policy. Score deltas are app-specific."
+    },
+    {
+      "source_id": "clinpgx_pathway",
+      "name": "ClinPGx / PharmGKB pathway annotation import",
+      "organization": "ClinPGx / CPIC / PharmGKB",
+      "source_type": "pathway",
+      "version": "imported-2026-05-15",
+      "evidence_tier": "pathway",
+      "last_reviewed": "2026-05-15",
+      "url": "https://api.pharmgkb.org",
+      "notes": "Imported from structured ClinPGx / PharmGKB style source data and converted through PGxAI scoring policy. Score deltas are app-specific."
+    }
+  ]
+}

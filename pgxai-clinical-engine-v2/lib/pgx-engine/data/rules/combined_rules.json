@@ -1,0 +1,858 @@
+{
+  "version": "2.0.0",
+  "rules": [
+    {
+      "rule_id": "combined_amitriptyline_cyp2d6_pm_cyp2c19_pm_v1",
+      "layer": "combined",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "clinicalSafetyDelta": -12,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "high_priority_tca_review",
+        "patientText": "Both CYP2D6 and CYP2C19 reduced-function results point toward higher TCA exposure risk.",
+        "clinicianText": "Combined CYP2D6 poor and CYP2C19 poor status creates a high-priority TCA exposure/safety review; numerical score cannot override this rule."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined reduced TCA clearance pathways",
+        "expectedEffect": "substantially higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_amitriptyline_cyp2d6_um_cyp2c19_um_v1",
+      "layer": "combined",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -16,
+        "efficacyRiskDelta": 26,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "review_low_exposure_risk",
+        "patientText": "Both CYP2D6 and CYP2C19 increased-function results may lower TCA exposure.",
+        "clinicianText": "Combined increased function pathways raise low-exposure/response uncertainty; TDM context is important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined increased TCA clearance pathways",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_imipramine_cyp2d6_pm_cyp2c19_pm_v1",
+      "layer": "combined",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "clinicalSafetyDelta": -12,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "high_priority_tca_review",
+        "patientText": "Both CYP2D6 and CYP2C19 reduced-function results point toward higher TCA exposure risk.",
+        "clinicianText": "Combined CYP2D6 poor and CYP2C19 poor status creates a high-priority TCA exposure/safety review; numerical score cannot override this rule."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined reduced TCA clearance pathways",
+        "expectedEffect": "substantially higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_imipramine_cyp2d6_um_cyp2c19_um_v1",
+      "layer": "combined",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -16,
+        "efficacyRiskDelta": 26,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "review_low_exposure_risk",
+        "patientText": "Both CYP2D6 and CYP2C19 increased-function results may lower TCA exposure.",
+        "clinicianText": "Combined increased function pathways raise low-exposure/response uncertainty; TDM context is important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined increased TCA clearance pathways",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_clomipramine_cyp2d6_pm_cyp2c19_pm_v1",
+      "layer": "combined",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "clinicalSafetyDelta": -12,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "high_priority_tca_review",
+        "patientText": "Both CYP2D6 and CYP2C19 reduced-function results point toward higher TCA exposure risk.",
+        "clinicianText": "Combined CYP2D6 poor and CYP2C19 poor status creates a high-priority TCA exposure/safety review; numerical score cannot override this rule."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined reduced TCA clearance pathways",
+        "expectedEffect": "substantially higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_clomipramine_cyp2d6_um_cyp2c19_um_v1",
+      "layer": "combined",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -16,
+        "efficacyRiskDelta": 26,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "review_low_exposure_risk",
+        "patientText": "Both CYP2D6 and CYP2C19 increased-function results may lower TCA exposure.",
+        "clinicianText": "Combined increased function pathways raise low-exposure/response uncertainty; TDM context is important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined increased TCA clearance pathways",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_doxepin_cyp2d6_pm_cyp2c19_pm_v1",
+      "layer": "combined",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -18,
+        "exposureRiskDelta": 24,
+        "clinicalSafetyDelta": -12,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "high_priority_tca_review",
+        "patientText": "Both CYP2D6 and CYP2C19 reduced-function results point toward higher TCA exposure risk.",
+        "clinicianText": "Combined CYP2D6 poor and CYP2C19 poor status creates a high-priority TCA exposure/safety review; numerical score cannot override this rule."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined reduced TCA clearance pathways",
+        "expectedEffect": "substantially higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_doxepin_cyp2d6_um_cyp2c19_um_v1",
+      "layer": "combined",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "rapid",
+              "ultrarapid"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -16,
+        "efficacyRiskDelta": 26,
+        "evidenceConfidenceDelta": 5
+      },
+      "recommendation": {
+        "bucketImpact": "consider_alternative",
+        "action": "review_low_exposure_risk",
+        "patientText": "Both CYP2D6 and CYP2C19 increased-function results may lower TCA exposure.",
+        "clinicianText": "Combined increased function pathways raise low-exposure/response uncertainty; TDM context is important."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_tca_2016",
+        "source_version": "2016 update",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Combined increased TCA clearance pathways",
+        "expectedEffect": "lower exposure",
+        "riskType": "reduced_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_sertraline_cyp2c19_pm_cyp2b6_poor_v1",
+      "layer": "combined",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "gene": "CYP2B6",
+            "phenotypeIn": [
+              "poor",
+              "intermediate"
+            ],
+            "phenotypeType": "functional"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -10,
+        "exposureRiskDelta": 16,
+        "evidenceConfidenceDelta": 4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_multigene_sertraline_exposure",
+        "patientText": "CYP2C19 poor metabolism plus reduced CYP2B6 activity may increase sertraline exposure uncertainty.",
+        "clinicianText": "CYP2C19 is dominant in this prototype; CYP2B6 adds secondary exposure signal."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Combined CYP2C19 and CYP2B6 reduced pathway activity",
+        "expectedEffect": "higher exposure",
+        "riskType": "toxicity_exposure"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_citalopram_cyp2c19_pm_qt_v1",
+      "layer": "combined",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -8,
+        "exposureRiskDelta": 18,
+        "clinicalSafetyDelta": -25
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_exposure_review",
+        "patientText": "CYP2C19 poor metabolism and QT risk together create a higher-priority review for citalopram.",
+        "clinicianText": "Citalopram CYP2C19 poor-metabolizer exposure concerns and QT risk should trigger clinician review."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "fda_citalopram_label",
+        "source_version": "current label concept reviewed 2026-05-14",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Exposure-sensitive QT safety concern",
+        "expectedEffect": "higher QT-related safety concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_escitalopram_cyp2c19_pm_qt_v1",
+      "layer": "combined",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2C19",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 14,
+        "clinicalSafetyDelta": -18
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_exposure_review",
+        "patientText": "CYP2C19 poor metabolism and QT risk together increase escitalopram review priority.",
+        "clinicianText": "Escitalopram CYP2C19 poor-metabolizer exposure concerns plus QT risk should trigger clinician review."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "cpic_sri_2023",
+        "source_version": "2023",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Exposure-sensitive QT safety concern",
+        "expectedEffect": "higher QT-related safety concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_paroxetine_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_venlafaxine_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_vortioxetine_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "vortioxetine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_amitriptyline_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_nortriptyline_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_imipramine_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_clomipramine_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "combined_doxepin_cyp2d6_pm_strong_inhibitor_v1",
+      "layer": "combined",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "gene": "CYP2D6",
+            "phenotypeIn": [
+              "poor"
+            ],
+            "phenotypeType": "functional"
+          },
+          {
+            "medicationCategory": "cyp2d6_strong_inhibitor"
+          }
+        ]
+      },
+      "effect": {
+        "metabolismFitDelta": -6,
+        "exposureRiskDelta": 10,
+        "interactionRiskDelta": 12,
+        "clinicalSafetyDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "review_phenoconverted_poor_cyp2d6",
+        "patientText": "A CYP2D6 inhibitor is present and functional CYP2D6 is already poor, so CYP2D6-substrate exposure uncertainty is higher.",
+        "clinicianText": "Strong CYP2D6 inhibition plus poor functional CYP2D6 status increases CYP2D6 substrate interaction risk."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "mechanistic_cyp_pathways",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "CYP2D6 inhibition on a CYP2D6 substrate",
+        "expectedEffect": "higher exposure/interaction risk",
+        "riskType": "drug_interaction"
+      },
+      "last_reviewed": "2026-05-14"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+import type { ReactNode } from "react";
+export function PageShell({ eyebrow, title, description, actions, children }: { eyebrow?: string; title: string; description?: string; actions?: ReactNode; children: ReactNode }) {
+  return <main className="mx-auto max-w-7xl px-4 py-10"><section className="mb-8 rounded-[2rem] bg-gradient-to-br from-teal-900 via-teal-800 to-slate-900 p-7 text-white shadow-soft"><div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between"><div>{eyebrow && <p className="text-xs font-black uppercase tracking-[.28em] text-teal-100">{eyebrow}</p>}<h1 className="mt-3 max-w-5xl text-3xl font-black tracking-tight sm:text-5xl">{title}</h1>{description && <p className="mt-4 max-w-3xl text-base leading-7 text-teal-50">{description}</p>}</div>{actions && <div className="flex flex-wrap gap-3">{actions}</div>}</div></section>{children}</main>;
+}

@@ -1,0 +1,1779 @@
+{
+  "version": "2.0.0",
+  "rules": [
+    {
+      "rule_id": "safety_bupropion_seizure_history_hard_stop_v1",
+      "layer": "clinical_safety",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "seizureRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "avoid",
+        "hardStop": true,
+        "clinicalSafetyDelta": -90,
+        "exposureRiskDelta": 20
+      },
+      "recommendation": {
+        "bucketImpact": "avoid",
+        "action": "avoid_bucket_in_prototype",
+        "patientText": "Seizure history is a high-priority safety concern for bupropion in this prototype.",
+        "clinicianText": "Bupropion seizure contraindication/safety labeling concept overrides numerical PGx compatibility."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "dailymed_bupropion_label",
+        "source_version": "current label concept reviewed 2026-05-14",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Bupropion lowers seizure threshold",
+        "expectedEffect": "higher seizure risk",
+        "riskType": "contraindication"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_citalopram_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -35,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "fda_citalopram_label",
+        "source_version": "current label concept reviewed 2026-05-14",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_escitalopram_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -22,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_amitriptyline_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -35,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_nortriptyline_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -35,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_imipramine_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -35,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_clomipramine_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -35,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_doxepin_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -35,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_trazodone_qt_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "trazodone",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "qtRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -22,
+        "exposureRiskDelta": 8,
+        "interactionRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "qt_clinical_review",
+        "patientText": "QT risk was entered, so medications with QT burden are downgraded for clinician review.",
+        "clinicianText": "QT risk safety gate prevents a high numerical score from becoming a preferred bucket."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "QT prolongation safety burden",
+        "expectedEffect": "higher cardiac monitoring concern",
+        "riskType": "cardiac_safety"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_amitriptyline_overdose_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "suicideOverdoseRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "clinical_review_required",
+        "hardStop": true,
+        "clinicalSafetyDelta": -60
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "overdose_toxicity_review",
+        "patientText": "TCA overdose toxicity risk makes this a clinical-review-required result in the prototype.",
+        "clinicianText": "TCA overdose toxicity concerns override preference or PGx-compatible scoring."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "TCA overdose toxicity burden",
+        "expectedEffect": "higher safety concern",
+        "riskType": "overdose_toxicity"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_nortriptyline_overdose_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "suicideOverdoseRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "clinical_review_required",
+        "hardStop": true,
+        "clinicalSafetyDelta": -60
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "overdose_toxicity_review",
+        "patientText": "TCA overdose toxicity risk makes this a clinical-review-required result in the prototype.",
+        "clinicianText": "TCA overdose toxicity concerns override preference or PGx-compatible scoring."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "TCA overdose toxicity burden",
+        "expectedEffect": "higher safety concern",
+        "riskType": "overdose_toxicity"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_imipramine_overdose_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "suicideOverdoseRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "clinical_review_required",
+        "hardStop": true,
+        "clinicalSafetyDelta": -60
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "overdose_toxicity_review",
+        "patientText": "TCA overdose toxicity risk makes this a clinical-review-required result in the prototype.",
+        "clinicianText": "TCA overdose toxicity concerns override preference or PGx-compatible scoring."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "TCA overdose toxicity burden",
+        "expectedEffect": "higher safety concern",
+        "riskType": "overdose_toxicity"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_clomipramine_overdose_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "suicideOverdoseRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "clinical_review_required",
+        "hardStop": true,
+        "clinicalSafetyDelta": -60
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "overdose_toxicity_review",
+        "patientText": "TCA overdose toxicity risk makes this a clinical-review-required result in the prototype.",
+        "clinicianText": "TCA overdose toxicity concerns override preference or PGx-compatible scoring."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "TCA overdose toxicity burden",
+        "expectedEffect": "higher safety concern",
+        "riskType": "overdose_toxicity"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_doxepin_overdose_risk_v1",
+      "layer": "clinical_safety",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "suicideOverdoseRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "clinical_review_required",
+        "hardStop": true,
+        "clinicalSafetyDelta": -60
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "overdose_toxicity_review",
+        "patientText": "TCA overdose toxicity risk makes this a clinical-review-required result in the prototype.",
+        "clinicianText": "TCA overdose toxicity concerns override preference or PGx-compatible scoring."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "TCA overdose toxicity burden",
+        "expectedEffect": "higher safety concern",
+        "riskType": "overdose_toxicity"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_ssri_bleeding_risk_v1",
+      "layer": "clinical_safety",
+      "drug_class": "SSRI",
+      "conditions": {
+        "all": [
+          {
+            "anyOf": [
+              {
+                "riskFactor": "bleedingRisk",
+                "value": "yes"
+              },
+              {
+                "medicationCategory": "nsaid"
+              },
+              {
+                "medicationCategory": "anticoagulant"
+              },
+              {
+                "medicationCategory": "antiplatelet"
+              }
+            ]
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "interactionRiskDelta": 14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "bleeding_risk_review",
+        "patientText": "Bleeding-risk context or NSAID/anticoagulant medication was entered, so serotonergic antidepressants are flagged.",
+        "clinicianText": "SSRI/SNRI/serotonergic bleeding risk context should be reviewed, especially with NSAIDs, antiplatelets, or anticoagulants."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Serotonergic platelet-effect safety context",
+        "expectedEffect": "higher bleeding-risk review priority",
+        "riskType": "bleeding"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_snri_bleeding_risk_v1",
+      "layer": "clinical_safety",
+      "drug_class": "SNRI",
+      "conditions": {
+        "all": [
+          {
+            "anyOf": [
+              {
+                "riskFactor": "bleedingRisk",
+                "value": "yes"
+              },
+              {
+                "medicationCategory": "nsaid"
+              },
+              {
+                "medicationCategory": "anticoagulant"
+              },
+              {
+                "medicationCategory": "antiplatelet"
+              }
+            ]
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "interactionRiskDelta": 14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "bleeding_risk_review",
+        "patientText": "Bleeding-risk context or NSAID/anticoagulant medication was entered, so serotonergic antidepressants are flagged.",
+        "clinicianText": "SSRI/SNRI/serotonergic bleeding risk context should be reviewed, especially with NSAIDs, antiplatelets, or anticoagulants."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Serotonergic platelet-effect safety context",
+        "expectedEffect": "higher bleeding-risk review priority",
+        "riskType": "bleeding"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_serotonin_modulator_bleeding_risk_v1",
+      "layer": "clinical_safety",
+      "drug_class": "Serotonin Modulator",
+      "conditions": {
+        "all": [
+          {
+            "anyOf": [
+              {
+                "riskFactor": "bleedingRisk",
+                "value": "yes"
+              },
+              {
+                "medicationCategory": "nsaid"
+              },
+              {
+                "medicationCategory": "anticoagulant"
+              },
+              {
+                "medicationCategory": "antiplatelet"
+              }
+            ]
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "interactionRiskDelta": 14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "bleeding_risk_review",
+        "patientText": "Bleeding-risk context or NSAID/anticoagulant medication was entered, so serotonergic antidepressants are flagged.",
+        "clinicianText": "SSRI/SNRI/serotonergic bleeding risk context should be reviewed, especially with NSAIDs, antiplatelets, or anticoagulants."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Serotonergic platelet-effect safety context",
+        "expectedEffect": "higher bleeding-risk review priority",
+        "riskType": "bleeding"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_bipolar_mania_all_antidepressants_v1",
+      "layer": "clinical_safety",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "bipolarHistory",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "clinical_review_required",
+        "hardStop": true,
+        "clinicalSafetyDelta": -45
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "mania_risk_clinical_review",
+        "patientText": "Bipolar/mania history was entered; antidepressant ranking requires clinician review in this prototype.",
+        "clinicianText": "Possible mania-switch risk is modeled as a global safety gate; PGx cannot override it."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Clinical history safety gate",
+        "expectedEffect": "requires clinician review",
+        "riskType": "mania_switch"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_citalopram_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_escitalopram_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_sertraline_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_fluoxetine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_fluvoxamine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "fluvoxamine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_paroxetine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_venlafaxine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_duloxetine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_amitriptyline_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_nortriptyline_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_imipramine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_clomipramine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_doxepin_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_bupropion_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_mirtazapine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_vortioxetine_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "vortioxetine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_trazodone_hepatic_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "trazodone",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "hepaticImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -14,
+        "exposureRiskDelta": 8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "hepatic_review",
+        "patientText": "Hepatic impairment was entered, reducing confidence/safety for hepatically cleared medications.",
+        "clinicianText": "Hepatic impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced hepatic reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_venlafaxine_renal_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "renalImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "exposureRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "renal_review",
+        "patientText": "Renal impairment was entered, reducing confidence/safety for medications with renal review needs.",
+        "clinicianText": "Renal impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced renal reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_duloxetine_renal_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "renalImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "exposureRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "renal_review",
+        "patientText": "Renal impairment was entered, reducing confidence/safety for medications with renal review needs.",
+        "clinicianText": "Renal impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced renal reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_desvenlafaxine_renal_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "desvenlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "renalImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "exposureRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "renal_review",
+        "patientText": "Renal impairment was entered, reducing confidence/safety for medications with renal review needs.",
+        "clinicianText": "Renal impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced renal reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_bupropion_renal_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "renalImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "exposureRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "renal_review",
+        "patientText": "Renal impairment was entered, reducing confidence/safety for medications with renal review needs.",
+        "clinicianText": "Renal impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced renal reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_mirtazapine_renal_impairment_v1",
+      "layer": "clinical_safety",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "renalImpairment",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "exposureRiskDelta": 6
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "renal_review",
+        "patientText": "Renal impairment was entered, reducing confidence/safety for medications with renal review needs.",
+        "clinicianText": "Renal impairment should be reviewed with drug-specific label and dose context."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reduced renal reserve",
+        "expectedEffect": "higher exposure/safety uncertainty",
+        "riskType": "organ_impairment"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_pregnancy_lactation_all_v1",
+      "layer": "clinical_safety",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "pregnancyLactation",
+            "valueIn": [
+              "pregnant",
+              "lactating",
+              "planning"
+            ]
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -12,
+        "evidenceConfidenceDelta": -4
+      },
+      "recommendation": {
+        "bucketImpact": "clinical_review_required",
+        "action": "pregnancy_lactation_review",
+        "patientText": "Pregnancy/lactation context requires clinician review; this prototype does not rank reproductive safety.",
+        "clinicianText": "Pregnancy/lactation context is outside PGx-only ranking and should trigger specialist/label review."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Reproductive safety context",
+        "expectedEffect": "requires clinician review",
+        "riskType": "pregnancy_lactation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_amitriptyline_elderly_fall_sedation_v1",
+      "layer": "clinical_safety",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "elderlyFallRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -20,
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "fall_sedation_review",
+        "patientText": "Fall/sedation risk was entered; sedating or anticholinergic medications are downgraded.",
+        "clinicianText": "Sedation/anticholinergic burden requires review in patients with fall risk or frailty."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedation/fall-risk burden",
+        "expectedEffect": "higher fall/sedation concern",
+        "riskType": "falls_sedation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_nortriptyline_elderly_fall_sedation_v1",
+      "layer": "clinical_safety",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "elderlyFallRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -20,
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "fall_sedation_review",
+        "patientText": "Fall/sedation risk was entered; sedating or anticholinergic medications are downgraded.",
+        "clinicianText": "Sedation/anticholinergic burden requires review in patients with fall risk or frailty."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedation/fall-risk burden",
+        "expectedEffect": "higher fall/sedation concern",
+        "riskType": "falls_sedation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_imipramine_elderly_fall_sedation_v1",
+      "layer": "clinical_safety",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "elderlyFallRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -20,
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "fall_sedation_review",
+        "patientText": "Fall/sedation risk was entered; sedating or anticholinergic medications are downgraded.",
+        "clinicianText": "Sedation/anticholinergic burden requires review in patients with fall risk or frailty."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedation/fall-risk burden",
+        "expectedEffect": "higher fall/sedation concern",
+        "riskType": "falls_sedation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_clomipramine_elderly_fall_sedation_v1",
+      "layer": "clinical_safety",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "elderlyFallRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -20,
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "fall_sedation_review",
+        "patientText": "Fall/sedation risk was entered; sedating or anticholinergic medications are downgraded.",
+        "clinicianText": "Sedation/anticholinergic burden requires review in patients with fall risk or frailty."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedation/fall-risk burden",
+        "expectedEffect": "higher fall/sedation concern",
+        "riskType": "falls_sedation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_doxepin_elderly_fall_sedation_v1",
+      "layer": "clinical_safety",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "elderlyFallRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -20,
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "fall_sedation_review",
+        "patientText": "Fall/sedation risk was entered; sedating or anticholinergic medications are downgraded.",
+        "clinicianText": "Sedation/anticholinergic burden requires review in patients with fall risk or frailty."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedation/fall-risk burden",
+        "expectedEffect": "higher fall/sedation concern",
+        "riskType": "falls_sedation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_mirtazapine_elderly_fall_sedation_v1",
+      "layer": "clinical_safety",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "elderlyFallRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -20,
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "fall_sedation_review",
+        "patientText": "Fall/sedation risk was entered; sedating or anticholinergic medications are downgraded.",
+        "clinicianText": "Sedation/anticholinergic burden requires review in patients with fall risk or frailty."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedation/fall-risk burden",
+        "expectedEffect": "higher fall/sedation concern",
+        "riskType": "falls_sedation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_trazodone_elderly_fall_sedation_v1",
+      "layer": "clinical_safety",
+      "drug": "trazodone",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "elderlyFallRisk",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -20,
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "fall_sedation_review",
+        "patientText": "Fall/sedation risk was entered; sedating or anticholinergic medications are downgraded.",
+        "clinicianText": "Sedation/anticholinergic burden requires review in patients with fall risk or frailty."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedation/fall-risk burden",
+        "expectedEffect": "higher fall/sedation concern",
+        "riskType": "falls_sedation"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "safety_serotonergic_combination_v1",
+      "layer": "clinical_safety",
+      "conditions": {
+        "all": [
+          {
+            "drugFlag": "serotonergic",
+            "value": true
+          },
+          {
+            "medicationCategory": "serotonergic"
+          }
+        ]
+      },
+      "effect": {
+        "clinicalSafetyDelta": -18,
+        "interactionRiskDelta": 18
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "serotonergic_combination_review",
+        "patientText": "A serotonergic current medication was entered, so serotonergic antidepressants receive a combination warning.",
+        "clinicianText": "Serotonergic combinations may require serotonin-syndrome interaction review."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Serotonergic combination",
+        "expectedEffect": "higher serotonin-toxicity interaction concern",
+        "riskType": "serotonin_syndrome"
+      },
+      "last_reviewed": "2026-05-14"
+    }
+  ]
+}

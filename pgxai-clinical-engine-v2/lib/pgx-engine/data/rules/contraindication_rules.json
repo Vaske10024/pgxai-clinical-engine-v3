@@ -1,0 +1,185 @@
+{
+  "version": "2.0.0",
+  "rules": [
+    {
+      "rule_id": "contraindication_ssri_maoi_combination_v1",
+      "layer": "contraindication",
+      "drug_class": "SSRI",
+      "conditions": {
+        "all": [
+          {
+            "medicationCategory": "maoi"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "avoid",
+        "hardStop": true,
+        "clinicalSafetyDelta": -85,
+        "interactionRiskDelta": 50
+      },
+      "recommendation": {
+        "bucketImpact": "avoid",
+        "action": "avoid_bucket_in_prototype",
+        "patientText": "A current MAOI/MAOI-like medication was entered, so serotonergic antidepressants are placed in avoid for this prototype pending clinician review.",
+        "clinicianText": "MAOI combination risk is modeled as a hard safety gate; confirm actual medication and washout context clinically."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "MAOI/serotonergic combination",
+        "expectedEffect": "serious interaction concern",
+        "riskType": "contraindication"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "contraindication_snri_maoi_combination_v1",
+      "layer": "contraindication",
+      "drug_class": "SNRI",
+      "conditions": {
+        "all": [
+          {
+            "medicationCategory": "maoi"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "avoid",
+        "hardStop": true,
+        "clinicalSafetyDelta": -85,
+        "interactionRiskDelta": 50
+      },
+      "recommendation": {
+        "bucketImpact": "avoid",
+        "action": "avoid_bucket_in_prototype",
+        "patientText": "A current MAOI/MAOI-like medication was entered, so serotonergic antidepressants are placed in avoid for this prototype pending clinician review.",
+        "clinicianText": "MAOI combination risk is modeled as a hard safety gate; confirm actual medication and washout context clinically."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "MAOI/serotonergic combination",
+        "expectedEffect": "serious interaction concern",
+        "riskType": "contraindication"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "contraindication_tca_maoi_combination_v1",
+      "layer": "contraindication",
+      "drug_class": "TCA",
+      "conditions": {
+        "all": [
+          {
+            "medicationCategory": "maoi"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "avoid",
+        "hardStop": true,
+        "clinicalSafetyDelta": -85,
+        "interactionRiskDelta": 50
+      },
+      "recommendation": {
+        "bucketImpact": "avoid",
+        "action": "avoid_bucket_in_prototype",
+        "patientText": "A current MAOI/MAOI-like medication was entered, so serotonergic antidepressants are placed in avoid for this prototype pending clinician review.",
+        "clinicianText": "MAOI combination risk is modeled as a hard safety gate; confirm actual medication and washout context clinically."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "MAOI/serotonergic combination",
+        "expectedEffect": "serious interaction concern",
+        "riskType": "contraindication"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "contraindication_serotonin_modulator_maoi_combination_v1",
+      "layer": "contraindication",
+      "drug_class": "Serotonin Modulator",
+      "conditions": {
+        "all": [
+          {
+            "medicationCategory": "maoi"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "avoid",
+        "hardStop": true,
+        "clinicalSafetyDelta": -85,
+        "interactionRiskDelta": 50
+      },
+      "recommendation": {
+        "bucketImpact": "avoid",
+        "action": "avoid_bucket_in_prototype",
+        "patientText": "A current MAOI/MAOI-like medication was entered, so serotonergic antidepressants are placed in avoid for this prototype pending clinician review.",
+        "clinicianText": "MAOI combination risk is modeled as a hard safety gate; confirm actual medication and washout context clinically."
+      },
+      "evidence": {
+        "level": "moderate",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "MAOI/serotonergic combination",
+        "expectedEffect": "serious interaction concern",
+        "riskType": "contraindication"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "contraindication_bupropion_eating_disorder_v1",
+      "layer": "contraindication",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "riskFactor": "eatingDisorderHistory",
+            "value": "yes"
+          }
+        ]
+      },
+      "effect": {
+        "bucketOverride": "avoid",
+        "hardStop": true,
+        "clinicalSafetyDelta": -85
+      },
+      "recommendation": {
+        "bucketImpact": "avoid",
+        "action": "avoid_bucket_in_prototype",
+        "patientText": "Eating-disorder history is a high-priority bupropion safety concern in this prototype.",
+        "clinicianText": "Bupropion eating-disorder contraindication/safety labeling concept overrides numerical scoring."
+      },
+      "evidence": {
+        "level": "high",
+        "source_id": "dailymed_bupropion_label",
+        "source_version": "current label concept reviewed 2026-05-14",
+        "confidence": "high"
+      },
+      "explainability": {
+        "mechanism": "Bupropion seizure-threshold safety concern",
+        "expectedEffect": "higher seizure concern",
+        "riskType": "contraindication"
+      },
+      "last_reviewed": "2026-05-14"
+    }
+  ]
+}

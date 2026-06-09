@@ -1,0 +1,182 @@
+{
+  "citalopram": {
+    "pgxaiDrugId": "citalopram",
+    "names": [
+      "Citalopram",
+      "citalopram",
+      "Celexa"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "escitalopram": {
+    "pgxaiDrugId": "escitalopram",
+    "names": [
+      "Escitalopram",
+      "escitalopram",
+      "Lexapro"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "sertraline": {
+    "pgxaiDrugId": "sertraline",
+    "names": [
+      "Sertraline",
+      "sertraline",
+      "Zoloft"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "fluoxetine": {
+    "pgxaiDrugId": "fluoxetine",
+    "names": [
+      "Fluoxetine",
+      "fluoxetine",
+      "Prozac"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "fluvoxamine": {
+    "pgxaiDrugId": "fluvoxamine",
+    "names": [
+      "Fluvoxamine",
+      "fluvoxamine",
+      "Luvox"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "paroxetine": {
+    "pgxaiDrugId": "paroxetine",
+    "names": [
+      "Paroxetine",
+      "paroxetine",
+      "Paxil"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "venlafaxine": {
+    "pgxaiDrugId": "venlafaxine",
+    "names": [
+      "Venlafaxine",
+      "venlafaxine",
+      "Effexor"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "duloxetine": {
+    "pgxaiDrugId": "duloxetine",
+    "names": [
+      "Duloxetine",
+      "duloxetine",
+      "Cymbalta"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "desvenlafaxine": {
+    "pgxaiDrugId": "desvenlafaxine",
+    "names": [
+      "Desvenlafaxine",
+      "desvenlafaxine",
+      "Pristiq"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "amitriptyline": {
+    "pgxaiDrugId": "amitriptyline",
+    "names": [
+      "Amitriptyline",
+      "amitriptyline",
+      "Elavil"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "nortriptyline": {
+    "pgxaiDrugId": "nortriptyline",
+    "names": [
+      "Nortriptyline",
+      "nortriptyline",
+      "Pamelor"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "imipramine": {
+    "pgxaiDrugId": "imipramine",
+    "names": [
+      "Imipramine",
+      "imipramine",
+      "Tofranil"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "clomipramine": {
+    "pgxaiDrugId": "clomipramine",
+    "names": [
+      "Clomipramine",
+      "clomipramine",
+      "Anafranil"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "doxepin": {
+    "pgxaiDrugId": "doxepin",
+    "names": [
+      "Doxepin",
+      "doxepin",
+      "Silenor"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "bupropion": {
+    "pgxaiDrugId": "bupropion",
+    "names": [
+      "Bupropion",
+      "bupropion",
+      "Wellbutrin"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "mirtazapine": {
+    "pgxaiDrugId": "mirtazapine",
+    "names": [
+      "Mirtazapine",
+      "mirtazapine",
+      "Remeron"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "vortioxetine": {
+    "pgxaiDrugId": "vortioxetine",
+    "names": [
+      "Vortioxetine",
+      "vortioxetine",
+      "Trintellix"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  },
+  "trazodone": {
+    "pgxaiDrugId": "trazodone",
+    "names": [
+      "Trazodone",
+      "trazodone",
+      "Desyrel"
+    ],
+    "clinpgxChemicalIds": [],
+    "include": true
+  }
+}

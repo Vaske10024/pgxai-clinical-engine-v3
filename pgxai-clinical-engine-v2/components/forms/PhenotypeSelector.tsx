@@ -1,0 +1,6 @@
+import { phenotypeOptions, testingMethodOptions } from "@/lib/data/phenotypes";
+import type { Phenotype, TestingMethod } from "@/lib/types";
+import { Field, Select } from "@/components/ui/Field";
+export function PhenotypeSelector({ cyp2d6, cyp2c19, testingMethod, onCyp2d6Change, onCyp2c19Change, onTestingMethodChange }: { cyp2d6: Phenotype; cyp2c19: Phenotype; testingMethod: TestingMethod; onCyp2d6Change: (v: Phenotype) => void; onCyp2c19Change: (v: Phenotype) => void; onTestingMethodChange: (v: TestingMethod) => void }) {
+  return <div className="grid gap-4 md:grid-cols-3"><Field label="CYP2D6 phenotype"><Select value={cyp2d6} onChange={(e) => onCyp2d6Change(e.target.value as Phenotype)}>{phenotypeOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}</Select></Field><Field label="CYP2C19 phenotype"><Select value={cyp2c19} onChange={(e) => onCyp2c19Change(e.target.value as Phenotype)}>{phenotypeOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}</Select></Field><Field label="Testing method"><Select value={testingMethod} onChange={(e) => onTestingMethodChange(e.target.value as TestingMethod)}>{testingMethodOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}</Select></Field></div>;
+}

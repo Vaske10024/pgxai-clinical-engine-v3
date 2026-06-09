@@ -1,0 +1,34 @@
+# Generated rule diff
+
+Generated: 2026-05-15T13:30:11.096Z
+
+Generated imported PGx rules: 21
+Imported duplicates suppressed: 1
+Local fallback PGx rules superseded at runtime: 20
+
+## Superseded local fallback rules
+
+- pgx_citalopram_cyp2c19_pm_v1 -> clinpgx_citalopram_cyp2c19_poor_guideline_high_fixture_cpic_sri_cyp2c19_citalopram_pm (pgx|citalopram|CYP2C19|poor)
+- pgx_citalopram_cyp2c19_um_v1 -> clinpgx_citalopram_cyp2c19_ultrarapid_guideline_high_fixture_cpic_sri_cyp2c19_citalopram_um (pgx|citalopram|CYP2C19|ultrarapid)
+- pgx_escitalopram_cyp2c19_pm_v1 -> clinpgx_escitalopram_cyp2c19_poor_guideline_high_fixture_cpic_sri_cyp2c19_escitalopram_pm (pgx|escitalopram|CYP2C19|poor)
+- pgx_escitalopram_cyp2c19_um_v1 -> clinpgx_escitalopram_cyp2c19_ultrarapid_guideline_high_fixture_cpic_sri_cyp2c19_escitalopram_um (pgx|escitalopram|CYP2C19|ultrarapid)
+- pgx_sertraline_cyp2c19_poor_v1 -> clinpgx_sertraline_cyp2c19_poor_guideline_moderate_fixture_cpic_sri_cyp2c19_sertraline_pm (pgx|sertraline|CYP2C19|poor)
+- pgx_sertraline_cyp2c19_ultrarapid_v1 -> clinpgx_sertraline_cyp2c19_ultrarapid_guideline_moderate_fixture_cpic_sri_cyp2c19_sertraline_um (pgx|sertraline|CYP2C19|ultrarapid)
+- pgx_sertraline_cyp2b6_poor_v1 -> clinpgx_sertraline_cyp2b6_poor_guideline_moderate_fixture_cpic_sri_cyp2b6_sertraline_pm (pgx|sertraline|CYP2B6|poor)
+- pgx_paroxetine_cyp2d6_pm_v1 -> clinpgx_paroxetine_cyp2d6_poor_clinical_annotation_fixture_clinical_paroxetine_cyp2d6_pm (pgx|paroxetine|CYP2D6|poor)
+- pgx_fluoxetine_cyp2d6_pm_v1 -> clinpgx_fluoxetine_cyp2d6_poor_clinical_annotation_fixture_clinical_fluoxetine_cyp2d6_pm (pgx|fluoxetine|CYP2D6|poor)
+- pgx_fluvoxamine_cyp2d6_pm_v1 -> clinpgx_fluvoxamine_cyp2d6_poor_pathway_fixture_pathway_fluvoxamine_cyp2d6 (pgx|fluvoxamine|CYP2D6|poor)
+- pgx_venlafaxine_cyp2d6_pm_v1 -> clinpgx_venlafaxine_cyp2d6_poor_clinical_annotation_fixture_clinical_venlafaxine_cyp2d6_pm (pgx|venlafaxine|CYP2D6|poor)
+- pgx_duloxetine_cyp2d6_pm_v1 -> clinpgx_duloxetine_cyp2d6_poor_clinical_annotation_fixture_clinical_duloxetine_cyp2d6_pm (pgx|duloxetine|CYP2D6|poor)
+- pgx_vortioxetine_cyp2d6_pm_v1 -> clinpgx_vortioxetine_cyp2d6_poor_label_fixture_label_vortioxetine_cyp2d6_pm (pgx|vortioxetine|CYP2D6|poor)
+- pgx_mirtazapine_cyp2d6_pm_v1 -> clinpgx_mirtazapine_cyp2d6_poor_pathway_fixture_pathway_mirtazapine_cyp2d6 (pgx|mirtazapine|CYP2D6|poor)
+- pgx_amitriptyline_cyp2d6_pm_v1 -> clinpgx_amitriptyline_cyp2d6_poor_guideline_high_fixture_cpic_tca_cyp2d6_amitriptyline_pm (pgx|amitriptyline|CYP2D6|poor)
+- pgx_nortriptyline_cyp2d6_pm_v1 -> clinpgx_nortriptyline_cyp2d6_poor_guideline_high_fixture_cpic_tca_cyp2d6_nortriptyline_pm (pgx|nortriptyline|CYP2D6|poor)
+- pgx_imipramine_cyp2d6_pm_v1 -> clinpgx_imipramine_cyp2d6_poor_guideline_high_fixture_cpic_tca_cyp2d6_imipramine_pm (pgx|imipramine|CYP2D6|poor)
+- pgx_amitriptyline_cyp2c19_pm_v1 -> clinpgx_amitriptyline_cyp2c19_poor_guideline_high_fixture_cpic_tca_cyp2c19_amitriptyline_pm (pgx|amitriptyline|CYP2C19|poor)
+- pgx_imipramine_cyp2c19_pm_v1 -> clinpgx_imipramine_cyp2c19_poor_guideline_high_fixture_cpic_tca_cyp2c19_imipramine_pm (pgx|imipramine|CYP2C19|poor)
+- pgx_bupropion_cyp2b6_poor_v1 -> clinpgx_bupropion_cyp2b6_poor_clinical_annotation_fixture_clinical_bupropion_cyp2b6_pm (pgx|bupropion|CYP2B6|poor)
+
+## Suppressed imported duplicates
+
+- clinpgx_citalopram_cyp2c19_poor_label_fixture_label_citalopram_cyp2c19_pm suppressed by clinpgx_citalopram_cyp2c19_poor_guideline_high_fixture_cpic_sri_cyp2c19_citalopram_pm (same_mechanism_lower_priority_imported_duplicate)

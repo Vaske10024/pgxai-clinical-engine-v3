@@ -1,0 +1,44 @@
+{
+  "gene": "CYP2B6",
+  "source_id": "cpic_sri_2023",
+  "alleles": {
+    "*1": {
+      "function": "normal",
+      "activity": 1,
+      "label": "normal function"
+    },
+    "*6": {
+      "function": "decreased",
+      "activity": 0.5,
+      "label": "decreased function"
+    },
+    "*9": {
+      "function": "decreased",
+      "activity": 0.5,
+      "label": "decreased function"
+    },
+    "*18": {
+      "function": "no_function",
+      "activity": 0,
+      "label": "no function"
+    }
+  },
+  "phenotypeThresholds": [
+    {
+      "max": 0.25,
+      "phenotype": "poor"
+    },
+    {
+      "min": 0.251,
+      "max": 1.25,
+      "phenotype": "intermediate"
+    },
+    {
+      "min": 1.251,
+      "phenotype": "normal"
+    }
+  ],
+  "notes": [
+    "Simplified optional CYP2B6 support; confidence is lower than CYP2D6/CYP2C19 in this prototype."
+  ]
+}

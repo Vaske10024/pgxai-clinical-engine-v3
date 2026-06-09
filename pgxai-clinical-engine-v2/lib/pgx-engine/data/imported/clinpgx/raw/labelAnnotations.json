@@ -1,0 +1,44 @@
+{
+  "data": [
+    {
+      "id": "fixture-label-citalopram-cyp2c19-pm",
+      "name": "Regulatory-label-style citalopram CYP2C19 annotation",
+      "sourceType": "drug_label",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/label",
+      "drug": {
+        "name": "citalopram"
+      },
+      "gene": {
+        "symbol": "CYP2C19"
+      },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "primary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "high",
+      "recommendationText": "Label-style source data associates CYP2C19 poor metabolizer status with increased citalopram exposure; this prototype treats it as a review signal.",
+      "sourceEvidenceLevel": "label"
+    },
+    {
+      "id": "fixture-label-vortioxetine-cyp2d6-pm",
+      "name": "Regulatory-label-style vortioxetine CYP2D6 annotation",
+      "sourceType": "drug_label",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/label",
+      "drug": {
+        "name": "vortioxetine"
+      },
+      "gene": {
+        "symbol": "CYP2D6"
+      },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "primary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "high",
+      "recommendationText": "Label-style source data associates CYP2D6 poor metabolizer status with higher modeled vortioxetine exposure in this prototype.",
+      "sourceEvidenceLevel": "label"
+    }
+  ]
+}

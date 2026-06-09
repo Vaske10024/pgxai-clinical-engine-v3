@@ -1,0 +1,6 @@
+import type { MissingDataWarning } from "@/lib/types";
+import { Card, CardHeader } from "@/components/ui/Card";
+export function MissingDataPanel({ warnings }: { warnings: MissingDataWarning[] }) {
+  const top = warnings.slice().sort((a, b) => b.confidencePenalty - a.confidencePenalty).slice(0, 6);
+  return <Card><CardHeader title="Missing data and uncertainty" description="Missing data reduce confidence; the engine does not fabricate certainty." />{warnings.length === 0 ? <p className="text-sm text-slate-600">No missing data warnings for the supplied context.</p> : <div className="space-y-4"><ol className="grid gap-2 md:grid-cols-2">{top.map((w, index) => <li key={w.id} className="rounded-2xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-950"><span className="font-black">{index + 1}. {w.missingField}: </span>{w.message}<span className="block text-xs font-semibold">Confidence penalty {w.confidencePenalty}; affected drugs {w.affectedDrugs.slice(0, 4).join(", ")}{w.affectedDrugs.length > 4 ? "…" : ""}</span></li>)}</ol><p className="text-sm leading-6 text-slate-600">Most useful missing inputs are usually current medications, CYP2D6/CYP2C19/CYP2B6 for pathway-relevant drugs, QT/seizure/mania risk status, dose context, and prior antidepressant trials.</p></div>}</Card>;
+}

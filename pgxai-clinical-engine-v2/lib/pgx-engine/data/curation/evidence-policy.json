@@ -1,0 +1,57 @@
+{
+  "sourceWeights": {
+    "guideline_high": 1,
+    "guideline_moderate": 0.8,
+    "label": 0.75,
+    "clinical_annotation": 0.65,
+    "pathway": 0.35,
+    "local_demo": 0.15
+  },
+  "impactMagnitudeToScore": {
+    "higher_exposure": {
+      "high": { "metabolismFitDelta": -32, "exposureRiskDelta": 40, "efficacyRiskDelta": 0, "bucketImpact": "use_with_caution" },
+      "moderate": { "metabolismFitDelta": -20, "exposureRiskDelta": 25, "efficacyRiskDelta": 0, "bucketImpact": "reasonable_with_monitoring" },
+      "low": { "metabolismFitDelta": -8, "exposureRiskDelta": 10, "efficacyRiskDelta": 0, "bucketImpact": null },
+      "unknown": { "metabolismFitDelta": -6, "exposureRiskDelta": 8, "efficacyRiskDelta": 0, "bucketImpact": null }
+    },
+    "lower_exposure": {
+      "high": { "metabolismFitDelta": -28, "exposureRiskDelta": 0, "efficacyRiskDelta": 35, "bucketImpact": "consider_alternative" },
+      "moderate": { "metabolismFitDelta": -18, "exposureRiskDelta": 0, "efficacyRiskDelta": 22, "bucketImpact": "reasonable_with_monitoring" },
+      "low": { "metabolismFitDelta": -8, "exposureRiskDelta": 0, "efficacyRiskDelta": 10, "bucketImpact": null },
+      "unknown": { "metabolismFitDelta": -6, "exposureRiskDelta": 0, "efficacyRiskDelta": 8, "bucketImpact": null }
+    },
+    "altered_metabolite_balance": {
+      "high": { "metabolismFitDelta": -24, "exposureRiskDelta": 18, "efficacyRiskDelta": 18, "bucketImpact": "clinical_review_required" },
+      "moderate": { "metabolismFitDelta": -16, "exposureRiskDelta": 12, "efficacyRiskDelta": 12, "bucketImpact": "reasonable_with_monitoring" },
+      "low": { "metabolismFitDelta": -8, "exposureRiskDelta": 6, "efficacyRiskDelta": 6, "bucketImpact": null },
+      "unknown": { "metabolismFitDelta": -4, "exposureRiskDelta": 4, "efficacyRiskDelta": 4, "bucketImpact": null }
+    },
+    "uncertain": {
+      "high": { "metabolismFitDelta": -8, "exposureRiskDelta": 6, "efficacyRiskDelta": 6, "bucketImpact": "reasonable_with_monitoring" },
+      "moderate": { "metabolismFitDelta": -6, "exposureRiskDelta": 4, "efficacyRiskDelta": 4, "bucketImpact": null },
+      "low": { "metabolismFitDelta": -3, "exposureRiskDelta": 2, "efficacyRiskDelta": 2, "bucketImpact": null },
+      "unknown": { "metabolismFitDelta": -2, "exposureRiskDelta": 1, "efficacyRiskDelta": 1, "bucketImpact": null }
+    },
+    "no_major_action": {
+      "high": { "metabolismFitDelta": 0, "exposureRiskDelta": 0, "efficacyRiskDelta": 0, "bucketImpact": null },
+      "moderate": { "metabolismFitDelta": 0, "exposureRiskDelta": 0, "efficacyRiskDelta": 0, "bucketImpact": null },
+      "low": { "metabolismFitDelta": 0, "exposureRiskDelta": 0, "efficacyRiskDelta": 0, "bucketImpact": null },
+      "unknown": { "metabolismFitDelta": 0, "exposureRiskDelta": 0, "efficacyRiskDelta": 0, "bucketImpact": null }
+    }
+  },
+  "confidenceDeltas": {
+    "guideline_high": 10,
+    "guideline_moderate": 8,
+    "label": 6,
+    "clinical_annotation": 4,
+    "pathway": 2,
+    "unknown": 0
+  },
+  "clinicalSafetyDeltaByImpact": {
+    "higher_exposure": -6,
+    "lower_exposure": -3,
+    "altered_metabolite_balance": -5,
+    "uncertain": -2,
+    "no_major_action": 0
+  }
+}

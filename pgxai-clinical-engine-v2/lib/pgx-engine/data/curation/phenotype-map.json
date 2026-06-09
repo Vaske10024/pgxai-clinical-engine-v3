@@ -1,0 +1,16 @@
+{
+  "poor metabolizer": "poor",
+  "poor": "poor",
+  "intermediate metabolizer": "intermediate",
+  "intermediate": "intermediate",
+  "normal metabolizer": "normal",
+  "extensive metabolizer": "normal",
+  "normal": "normal",
+  "rapid metabolizer": "rapid",
+  "rapid": "rapid",
+  "ultrarapid metabolizer": "ultrarapid",
+  "ultra-rapid metabolizer": "ultrarapid",
+  "ultrarapid": "ultrarapid",
+  "indeterminate": "indeterminate",
+  "unknown": "unknown"
+}

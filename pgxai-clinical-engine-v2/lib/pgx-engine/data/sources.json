@@ -1,0 +1,82 @@
+{
+  "version": "2.0.0",
+  "sources": [
+    {
+      "source_id": "cpic_sri_2023",
+      "name": "CPIC Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+      "organization": "Clinical Pharmacogenetics Implementation Consortium",
+      "source_type": "clinical_guideline",
+      "version": "2023",
+      "evidence_tier": "guideline_high",
+      "last_reviewed": "2026-05-14",
+      "url": "https://www.clinpgx.org/guideline/PA166251452",
+      "notes": "Used for high-confidence CYP2C19/CYP2D6/CYP2B6 antidepressant PGx concepts. SLC6A4/HTR2A are documented but not used for ranking in this prototype."
+    },
+    {
+      "source_id": "cpic_tca_2016",
+      "name": "CPIC Guideline for CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+      "organization": "Clinical Pharmacogenetics Implementation Consortium",
+      "source_type": "clinical_guideline",
+      "version": "2016 update",
+      "evidence_tier": "guideline_high",
+      "last_reviewed": "2026-05-14",
+      "url": "https://www.clinpgx.org/guideline/PA166251445",
+      "notes": "Used for TCA CYP2D6/CYP2C19 exposure and combined-gene caution concepts."
+    },
+    {
+      "source_id": "fda_citalopram_label",
+      "name": "FDA label concept for citalopram QT and CYP2C19 poor-metabolizer exposure risk",
+      "organization": "US FDA / DailyMed label information",
+      "source_type": "regulatory_label",
+      "version": "current label concept reviewed 2026-05-14",
+      "evidence_tier": "label",
+      "last_reviewed": "2026-05-14",
+      "url": "https://www.accessdata.fda.gov/",
+      "notes": "Used for citalopram QT and CYP2C19 poor-metabolizer safety gate concepts."
+    },
+    {
+      "source_id": "dailymed_bupropion_label",
+      "name": "DailyMed label concept for bupropion seizure contraindication",
+      "organization": "US National Library of Medicine DailyMed",
+      "source_type": "regulatory_label",
+      "version": "current label concept reviewed 2026-05-14",
+      "evidence_tier": "label",
+      "last_reviewed": "2026-05-14",
+      "url": "https://dailymed.nlm.nih.gov/",
+      "notes": "Used for bupropion seizure-history hard-stop prototype rule."
+    },
+    {
+      "source_id": "pharmgkb_clinpgx_annotation",
+      "name": "PharmGKB / ClinPGx clinical annotation concept",
+      "organization": "PharmGKB / ClinPGx",
+      "source_type": "clinical_annotation",
+      "version": "reviewed 2026-05-14",
+      "evidence_tier": "pharmgkb_annotation",
+      "last_reviewed": "2026-05-14",
+      "url": "https://www.clinpgx.org/",
+      "notes": "Used for lower-confidence annotations and cross-checking source hierarchy."
+    },
+    {
+      "source_id": "mechanistic_cyp_pathways",
+      "name": "Mechanistic CYP pathway model for antidepressant clearance",
+      "organization": "PGxAI Clinical Engine v2",
+      "source_type": "mechanistic_model",
+      "version": "2.0.0",
+      "evidence_tier": "mechanistic",
+      "last_reviewed": "2026-05-14",
+      "url": null,
+      "notes": "Approximate pathway weights for transparent exposure modeling. These are intentionally lower-weight than guideline or label rules."
+    },
+    {
+      "source_id": "local_demo_rulebase_v2",
+      "name": "Local educational demo rulebase",
+      "organization": "PGxAI Clinical Engine v2",
+      "source_type": "local_heuristic",
+      "version": "2.0.0",
+      "evidence_tier": "local_demo",
+      "last_reviewed": "2026-05-14",
+      "url": null,
+      "notes": "Used for preference, missing-data, answer-quality, and limited-coverage fallback logic. It should not be interpreted as clinical guidance."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PGxAI Clinical Engine Rule",
+  "type": "object",
+  "required": [
+    "rule_id",
+    "layer",
+    "conditions",
+    "effect",
+    "recommendation",
+    "evidence",
+    "explainability"
+  ],
+  "properties": {
+    "rule_id": {
+      "type": "string"
+    },
+    "layer": {
+      "enum": [
+        "pgx",
+        "combined",
+        "phenoconversion",
+        "clinical_safety",
+        "preference",
+        "contraindication",
+        "answer_quality"
+      ]
+    },
+    "drug": {
+      "type": "string"
+    },
+    "drug_class": {
+      "type": "string"
+    },
+    "affected_gene": {
+      "type": "string"
+    },
+    "conditions": {
+      "type": "object"
+    },
+    "effect": {
+      "type": "object"
+    },
+    "recommendation": {
+      "type": "object"
+    },
+    "evidence": {
+      "type": "object"
+    },
+    "explainability": {
+      "type": "object"
+    },
+    "last_reviewed": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "version": "2.0.0",
+  "drugs": [
+    {
+      "id": "citalopram",
+      "name": "Citalopram",
+      "drugClass": "SSRI",
+      "evidenceTier": "guideline_high",
+      "evidenceConfidenceBase": 84,
+      "primarySources": [
+        "cpic_sri_2023",
+        "fda_citalopram_label"
+      ],
+      "pathways": {
+        "CYP2C19": 0.45,
+        "CYP3A4": 0.25,
+        "CYP2D6": 0.15,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "moderate",
+        "sexualSideEffects": "high",
+        "qt": "high",
+        "seizure": "low",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "moderate",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "SSRI with CYP2C19 exposure and QT-focused review needs."
+    },
+    {
+      "id": "escitalopram",
+      "name": "Escitalopram",
+      "drugClass": "SSRI",
+      "evidenceTier": "guideline_high",
+      "evidenceConfidenceBase": 84,
+      "primarySources": [
+        "cpic_sri_2023"
+      ],
+      "pathways": {
+        "CYP2C19": 0.55,
+        "CYP3A4": 0.2,
+        "CYP2D6": 0.1,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "moderate",
+        "sexualSideEffects": "high",
+        "qt": "moderate",
+        "seizure": "low",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "moderate",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "SSRI with CYP2C19 exposure considerations."
+    },
+    {
+      "id": "sertraline",
+      "name": "Sertraline",
+      "drugClass": "SSRI",
+      "evidenceTier": "guideline_moderate",
+      "evidenceConfidenceBase": 78,
+      "primarySources": [
+        "cpic_sri_2023"
+      ],
+      "pathways": {
+        "CYP2C19": 0.35,
+        "CYP2B6": 0.3,
+        "CYP2D6": 0.1,
+        "CYP3A4": 0.1,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "low",
+        "sexualSideEffects": "high",
+        "qt": "low",
+        "seizure": "low",
+        "overdoseToxicity": "low",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "moderate",
+        "nausea": "high",
+        "serotonergic": true
+      },
+      "summary": "SSRI with modeled CYP2C19 and CYP2B6 pathway contribution."
+    },
+    {
+      "id": "fluoxetine",
+      "name": "Fluoxetine",
+      "drugClass": "SSRI",
+      "evidenceTier": "guideline_moderate",
+      "evidenceConfidenceBase": 74,
+      "primarySources": [
+        "cpic_sri_2023"
+      ],
+      "pathways": {
+        "CYP2D6": 0.4,
+        "CYP2C9": 0.2,
+        "CYP2C19": 0.15,
+        "CYP3A4": 0.1,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "low",
+        "sexualSideEffects": "high",
+        "qt": "low",
+        "seizure": "low",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "high",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "SSRI and strong CYP2D6 inhibitor; long half-life is noted but not fully modeled."
+    },
+    {
+      "id": "fluvoxamine",
+      "name": "Fluvoxamine",
+      "drugClass": "SSRI",
+      "evidenceTier": "limited",
+      "evidenceConfidenceBase": 66,
+      "primarySources": [
+        "cpic_sri_2023"
+      ],
+      "pathways": {
+        "CYP2D6": 0.25,
+        "CYP1A2": 0.25,
+        "CYP2C19": 0.2,
+        "other": 0.3
+      },
+      "flags": {
+        "sedation": "moderate",
+        "weightGain": "moderate",
+        "sexualSideEffects": "high",
+        "qt": "low",
+        "seizure": "low",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "moderate",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "SSRI with interaction-review emphasis."
+    },
+    {
+      "id": "paroxetine",
+      "name": "Paroxetine",
+      "drugClass": "SSRI",
+      "evidenceTier": "guideline_moderate",
+      "evidenceConfidenceBase": 76,
+      "primarySources": [
+        "cpic_sri_2023"
+      ],
+      "pathways": {
+        "CYP2D6": 0.65,
+        "CYP3A4": 0.1,
+        "other": 0.25
+      },
+      "flags": {
+        "sedation": "moderate",
+        "weightGain": "high",
+        "sexualSideEffects": "high",
+        "qt": "low",
+        "seizure": "low",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "high",
+        "anticholinergic": "moderate",
+        "activation": "low",
+        "nausea": "low",
+        "serotonergic": true
+      },
+      "summary": "CYP2D6 substrate/inhibitor with preference and interaction concerns."
+    },
+    {
+      "id": "venlafaxine",
+      "name": "Venlafaxine",
+      "drugClass": "SNRI",
+      "evidenceTier": "guideline_moderate",
+      "evidenceConfidenceBase": 74,
+      "primarySources": [
+        "cpic_sri_2023"
+      ],
+      "pathways": {
+        "CYP2D6": 0.65,
+        "CYP3A4": 0.15,
+        "CYP2C19": 0.05,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "low",
+        "sexualSideEffects": "high",
+        "qt": "low",
+        "seizure": "moderate",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": true,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "high",
+        "nausea": "high",
+        "serotonergic": true
+      },
+      "summary": "SNRI with CYP2D6 metabolism and renal/hepatic review concepts."
+    },
+    {
+      "id": "duloxetine",
+      "name": "Duloxetine",
+      "drugClass": "SNRI",
+      "evidenceTier": "limited",
+      "evidenceConfidenceBase": 66,
+      "primarySources": [
+        "pharmgkb_clinpgx_annotation"
+      ],
+      "pathways": {
+        "CYP1A2": 0.45,
+        "CYP2D6": 0.25,
+        "other": 0.3
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "low",
+        "sexualSideEffects": "high",
+        "qt": "low",
+        "seizure": "low",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": true,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "moderate",
+        "nausea": "high",
+        "serotonergic": true
+      },
+      "summary": "SNRI with hepatic and renal review concepts; PGx actionability is lower confidence."
+    },
+    {
+      "id": "desvenlafaxine",
+      "name": "Desvenlafaxine",
+      "drugClass": "SNRI",
+      "evidenceTier": "limited",
+      "evidenceConfidenceBase": 62,
+      "primarySources": [
+        "mechanistic_cyp_pathways"
+      ],
+      "pathways": {
+        "CYP3A4": 0.05,
+        "other": 0.95
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "low",
+        "sexualSideEffects": "moderate",
+        "qt": "low",
+        "seizure": "moderate",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": false,
+        "renalCaution": true,
+        "bleeding": "high",
+        "anticholinergic": "low",
+        "activation": "moderate",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "SNRI included as low-PGx-dependence comparator; renal context matters more than PGx in this prototype."
+    },
+    {
+      "id": "amitriptyline",
+      "name": "Amitriptyline",
+      "drugClass": "TCA",
+      "evidenceTier": "guideline_high",
+      "evidenceConfidenceBase": 82,
+      "primarySources": [
+        "cpic_tca_2016"
+      ],
+      "pathways": {
+        "CYP2C19": 0.45,
+        "CYP2D6": 0.45,
+        "CYP3A4": 0.1
+      },
+      "flags": {
+        "sedation": "high",
+        "weightGain": "high",
+        "sexualSideEffects": "moderate",
+        "qt": "high",
+        "seizure": "moderate",
+        "overdoseToxicity": "high",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "moderate",
+        "anticholinergic": "high",
+        "activation": "low",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "TCA with CYP2D6/CYP2C19 exposure and overdose safety concerns."
+    },
+    {
+      "id": "nortriptyline",
+      "name": "Nortriptyline",
+      "drugClass": "TCA",
+      "evidenceTier": "guideline_high",
+      "evidenceConfidenceBase": 82,
+      "primarySources": [
+        "cpic_tca_2016"
+      ],
+      "pathways": {
+        "CYP2D6": 0.7,
+        "CYP2C19": 0.15,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "moderate",
+        "weightGain": "moderate",
+        "sexualSideEffects": "moderate",
+        "qt": "high",
+        "seizure": "moderate",
+        "overdoseToxicity": "high",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "moderate",
+        "anticholinergic": "high",
+        "activation": "low",
+        "nausea": "low",
+        "serotonergic": true
+      },
+      "summary": "TCA with CYP2D6 exposure and therapeutic-monitoring review concepts."
+    },
+    {
+      "id": "imipramine",
+      "name": "Imipramine",
+      "drugClass": "TCA",
+      "evidenceTier": "guideline_high",
+      "evidenceConfidenceBase": 80,
+      "primarySources": [
+        "cpic_tca_2016"
+      ],
+      "pathways": {
+        "CYP2C19": 0.35,
+        "CYP2D6": 0.45,
+        "other": 0.2
+      },
+      "flags": {
+        "sedation": "high",
+        "weightGain": "high",
+        "sexualSideEffects": "moderate",
+        "qt": "high",
+        "seizure": "moderate",
+        "overdoseToxicity": "high",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "moderate",
+        "anticholinergic": "high",
+        "activation": "low",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "TCA with safety overrides in overdose and QT-risk contexts."
+    },
+    {
+      "id": "clomipramine",
+      "name": "Clomipramine",
+      "drugClass": "TCA",
+      "evidenceTier": "guideline_high",
+      "evidenceConfidenceBase": 80,
+      "primarySources": [
+        "cpic_tca_2016"
+      ],
+      "pathways": {
+        "CYP2C19": 0.35,
+        "CYP2D6": 0.45,
+        "CYP1A2": 0.05,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "high",
+        "weightGain": "high",
+        "sexualSideEffects": "moderate",
+        "qt": "high",
+        "seizure": "moderate",
+        "overdoseToxicity": "high",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "moderate",
+        "anticholinergic": "high",
+        "activation": "low",
+        "nausea": "moderate",
+        "serotonergic": true
+      },
+      "summary": "TCA with strong safety review needs and serotonergic/anticholinergic burden."
+    },
+    {
+      "id": "doxepin",
+      "name": "Doxepin",
+      "drugClass": "TCA",
+      "evidenceTier": "guideline_moderate",
+      "evidenceConfidenceBase": 76,
+      "primarySources": [
+        "cpic_tca_2016"
+      ],
+      "pathways": {
+        "CYP2D6": 0.45,
+        "CYP2C19": 0.3,
+        "other": 0.25
+      },
+      "flags": {
+        "sedation": "high",
+        "weightGain": "high",
+        "sexualSideEffects": "moderate",
+        "qt": "high",
+        "seizure": "moderate",
+        "overdoseToxicity": "high",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "moderate",
+        "anticholinergic": "high",
+        "activation": "low",
+        "nausea": "low",
+        "serotonergic": true
+      },
+      "summary": "TCA with CYP2D6/CYP2C19 and high sedation/anticholinergic burden."
+    },
+    {
+      "id": "bupropion",
+      "name": "Bupropion",
+      "drugClass": "NDRI",
+      "evidenceTier": "limited",
+      "evidenceConfidenceBase": 64,
+      "primarySources": [
+        "dailymed_bupropion_label",
+        "mechanistic_cyp_pathways"
+      ],
+      "pathways": {
+        "CYP2B6": 0.75,
+        "other": 0.25
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "low",
+        "sexualSideEffects": "low",
+        "qt": "low",
+        "seizure": "high",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": true,
+        "bleeding": "low",
+        "anticholinergic": "low",
+        "activation": "high",
+        "nausea": "low",
+        "serotonergic": false
+      },
+      "summary": "NDRI with seizure-risk safety gate and CYP2D6-inhibitor phenoconversion role."
+    },
+    {
+      "id": "mirtazapine",
+      "name": "Mirtazapine",
+      "drugClass": "NaSSA",
+      "evidenceTier": "limited",
+      "evidenceConfidenceBase": 62,
+      "primarySources": [
+        "mechanistic_cyp_pathways"
+      ],
+      "pathways": {
+        "CYP1A2": 0.25,
+        "CYP2D6": 0.15,
+        "CYP3A4": 0.35,
+        "other": 0.25
+      },
+      "flags": {
+        "sedation": "high",
+        "weightGain": "high",
+        "sexualSideEffects": "low",
+        "qt": "low",
+        "seizure": "low",
+        "overdoseToxicity": "low",
+        "hepaticCaution": true,
+        "renalCaution": true,
+        "bleeding": "low",
+        "anticholinergic": "low",
+        "activation": "low",
+        "nausea": "low",
+        "serotonergic": false
+      },
+      "summary": "Non-SSRI option mainly affected by clinical and preference rules in this prototype."
+    },
+    {
+      "id": "vortioxetine",
+      "name": "Vortioxetine",
+      "drugClass": "Serotonin Modulator",
+      "evidenceTier": "guideline_moderate",
+      "evidenceConfidenceBase": 72,
+      "primarySources": [
+        "cpic_sri_2023"
+      ],
+      "pathways": {
+        "CYP2D6": 0.6,
+        "CYP3A4": 0.15,
+        "CYP2C9": 0.1,
+        "other": 0.15
+      },
+      "flags": {
+        "sedation": "low",
+        "weightGain": "low",
+        "sexualSideEffects": "moderate",
+        "qt": "low",
+        "seizure": "low",
+        "overdoseToxicity": "low",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "moderate",
+        "anticholinergic": "low",
+        "activation": "moderate",
+        "nausea": "high",
+        "serotonergic": true
+      },
+      "summary": "Serotonin modulator with CYP2D6 review."
+    },
+    {
+      "id": "trazodone",
+      "name": "Trazodone",
+      "drugClass": "Serotonin Modulator",
+      "evidenceTier": "limited",
+      "evidenceConfidenceBase": 60,
+      "primarySources": [
+        "mechanistic_cyp_pathways"
+      ],
+      "pathways": {
+        "CYP3A4": 0.7,
+        "CYP2D6": 0.05,
+        "other": 0.25
+      },
+      "flags": {
+        "sedation": "high",
+        "weightGain": "low",
+        "sexualSideEffects": "low",
+        "qt": "moderate",
+        "seizure": "low",
+        "overdoseToxicity": "moderate",
+        "hepaticCaution": true,
+        "renalCaution": false,
+        "bleeding": "moderate",
+        "anticholinergic": "low",
+        "activation": "low",
+        "nausea": "low",
+        "serotonergic": true
+      },
+      "summary": "Sedating serotonergic antidepressant included with lower PGx confidence and stronger safety/preference context."
+    }
+  ]
+}

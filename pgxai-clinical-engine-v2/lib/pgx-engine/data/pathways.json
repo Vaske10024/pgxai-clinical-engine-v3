@@ -1,0 +1,105 @@
+{
+  "version": "2.0.0",
+  "description": "Approximate pathway weights are also embedded in drugs.json for app use.",
+  "drugPathways": {
+    "citalopram": {
+      "CYP2C19": 0.45,
+      "CYP3A4": 0.25,
+      "CYP2D6": 0.15,
+      "other": 0.15
+    },
+    "escitalopram": {
+      "CYP2C19": 0.55,
+      "CYP3A4": 0.2,
+      "CYP2D6": 0.1,
+      "other": 0.15
+    },
+    "sertraline": {
+      "CYP2C19": 0.35,
+      "CYP2B6": 0.3,
+      "CYP2D6": 0.1,
+      "CYP3A4": 0.1,
+      "other": 0.15
+    },
+    "fluoxetine": {
+      "CYP2D6": 0.4,
+      "CYP2C9": 0.2,
+      "CYP2C19": 0.15,
+      "CYP3A4": 0.1,
+      "other": 0.15
+    },
+    "fluvoxamine": {
+      "CYP2D6": 0.25,
+      "CYP1A2": 0.25,
+      "CYP2C19": 0.2,
+      "other": 0.3
+    },
+    "paroxetine": {
+      "CYP2D6": 0.65,
+      "CYP3A4": 0.1,
+      "other": 0.25
+    },
+    "venlafaxine": {
+      "CYP2D6": 0.65,
+      "CYP3A4": 0.15,
+      "CYP2C19": 0.05,
+      "other": 0.15
+    },
+    "duloxetine": {
+      "CYP1A2": 0.45,
+      "CYP2D6": 0.25,
+      "other": 0.3
+    },
+    "desvenlafaxine": {
+      "CYP3A4": 0.05,
+      "other": 0.95
+    },
+    "amitriptyline": {
+      "CYP2C19": 0.45,
+      "CYP2D6": 0.45,
+      "CYP3A4": 0.1
+    },
+    "nortriptyline": {
+      "CYP2D6": 0.7,
+      "CYP2C19": 0.15,
+      "other": 0.15
+    },
+    "imipramine": {
+      "CYP2C19": 0.35,
+      "CYP2D6": 0.45,
+      "other": 0.2
+    },
+    "clomipramine": {
+      "CYP2C19": 0.35,
+      "CYP2D6": 0.45,
+      "CYP1A2": 0.05,
+      "other": 0.15
+    },
+    "doxepin": {
+      "CYP2D6": 0.45,
+      "CYP2C19": 0.3,
+      "other": 0.25
+    },
+    "bupropion": {
+      "CYP2B6": 0.75,
+      "other": 0.25
+    },
+    "mirtazapine": {
+      "CYP1A2": 0.25,
+      "CYP2D6": 0.15,
+      "CYP3A4": 0.35,
+      "other": 0.25
+    },
+    "vortioxetine": {
+      "CYP2D6": 0.6,
+      "CYP3A4": 0.15,
+      "CYP2C9": 0.1,
+      "other": 0.15
+    },
+    "trazodone": {
+      "CYP3A4": 0.7,
+      "CYP2D6": 0.05,
+      "other": 0.25
+    }
+  }
+}

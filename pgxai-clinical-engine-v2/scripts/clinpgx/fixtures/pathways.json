@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "id": "fixture-pathway-mirtazapine-cyp2d6",
+      "name": "Pathway-style mirtazapine CYP2D6 annotation",
+      "sourceType": "pathway",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/pathway",
+      "drug": { "name": "mirtazapine" },
+      "gene": { "symbol": "CYP2D6" },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "minor",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "low",
+      "recommendationText": "Pathway-style source data suggests CYP2D6 may contribute to mirtazapine metabolism; this is modeled as a low-confidence review signal.",
+      "sourceEvidenceLevel": "pathway"
+    },
+    {
+      "id": "fixture-pathway-fluvoxamine-cyp2d6",
+      "name": "Pathway-style fluvoxamine CYP2D6 annotation",
+      "sourceType": "pathway",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/pathway",
+      "drug": { "name": "fluvoxamine" },
+      "gene": { "symbol": "CYP2D6" },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "secondary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "low",
+      "recommendationText": "Pathway-style source data suggests CYP2D6 may contribute to fluvoxamine metabolism; this is modeled as a limited-confidence review signal.",
+      "sourceEvidenceLevel": "pathway"
+    }
+  ]
+}

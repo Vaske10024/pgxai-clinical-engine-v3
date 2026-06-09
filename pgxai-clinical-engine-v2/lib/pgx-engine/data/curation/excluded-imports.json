@@ -1,0 +1,4 @@
+{
+  "excludedSourceIds": [],
+  "notes": "Source record IDs listed here are skipped by the import pipeline with an explicit skipped-record report entry."
+}

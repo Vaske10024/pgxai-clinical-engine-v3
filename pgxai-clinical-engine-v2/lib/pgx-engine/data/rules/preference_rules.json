@@ -1,0 +1,1297 @@
+{
+  "version": "2.0.0",
+  "rules": [
+    {
+      "rule_id": "preference_amitriptyline_avoidSedation_v1",
+      "layer": "preference",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSedation",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -16
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sedation preference penalized sedating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_imipramine_avoidSedation_v1",
+      "layer": "preference",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSedation",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -16
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sedation preference penalized sedating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_clomipramine_avoidSedation_v1",
+      "layer": "preference",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSedation",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -16
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sedation preference penalized sedating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_doxepin_avoidSedation_v1",
+      "layer": "preference",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSedation",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -16
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sedation preference penalized sedating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_mirtazapine_avoidSedation_v1",
+      "layer": "preference",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSedation",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -16
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sedation preference penalized sedating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_trazodone_avoidSedation_v1",
+      "layer": "preference",
+      "drug": "trazodone",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSedation",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -16
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sedation preference penalized sedating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_paroxetine_avoidWeightGain_v1",
+      "layer": "preference",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidWeightGain",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid weight gain preference penalized medications with higher modeled weight-gain burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_amitriptyline_avoidWeightGain_v1",
+      "layer": "preference",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidWeightGain",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid weight gain preference penalized medications with higher modeled weight-gain burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_imipramine_avoidWeightGain_v1",
+      "layer": "preference",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidWeightGain",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid weight gain preference penalized medications with higher modeled weight-gain burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_clomipramine_avoidWeightGain_v1",
+      "layer": "preference",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidWeightGain",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid weight gain preference penalized medications with higher modeled weight-gain burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_doxepin_avoidWeightGain_v1",
+      "layer": "preference",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidWeightGain",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid weight gain preference penalized medications with higher modeled weight-gain burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_mirtazapine_avoidWeightGain_v1",
+      "layer": "preference",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidWeightGain",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid weight gain preference penalized medications with higher modeled weight-gain burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_citalopram_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "citalopram",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_escitalopram_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "escitalopram",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_sertraline_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_fluoxetine_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_fluvoxamine_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "fluvoxamine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_paroxetine_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "paroxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_venlafaxine_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_duloxetine_avoidSexualSideEffects_v1",
+      "layer": "preference",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidSexualSideEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid sexual side effects preference penalized medications with higher modeled sexual-side-effect burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_fluoxetine_avoidActivationAnxiety_v1",
+      "layer": "preference",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidActivationAnxiety",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -10
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid activation/anxiety preference penalized activating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_venlafaxine_avoidActivationAnxiety_v1",
+      "layer": "preference",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidActivationAnxiety",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -10
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid activation/anxiety preference penalized activating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_bupropion_avoidActivationAnxiety_v1",
+      "layer": "preference",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidActivationAnxiety",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -10
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid activation/anxiety preference penalized activating options.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_sertraline_avoidNausea_v1",
+      "layer": "preference",
+      "drug": "sertraline",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidNausea",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid nausea preference penalized medications with higher modeled nausea/GI burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_venlafaxine_avoidNausea_v1",
+      "layer": "preference",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidNausea",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid nausea preference penalized medications with higher modeled nausea/GI burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_duloxetine_avoidNausea_v1",
+      "layer": "preference",
+      "drug": "duloxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidNausea",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid nausea preference penalized medications with higher modeled nausea/GI burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_vortioxetine_avoidNausea_v1",
+      "layer": "preference",
+      "drug": "vortioxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidNausea",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -8
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable_with_monitoring",
+        "action": "preference_adjustment",
+        "patientText": "Avoid nausea preference penalized medications with higher modeled nausea/GI burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_amitriptyline_avoidAnticholinergicEffects_v1",
+      "layer": "preference",
+      "drug": "amitriptyline",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidAnticholinergicEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid anticholinergic effects preference penalized medications with high anticholinergic burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_nortriptyline_avoidAnticholinergicEffects_v1",
+      "layer": "preference",
+      "drug": "nortriptyline",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidAnticholinergicEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid anticholinergic effects preference penalized medications with high anticholinergic burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_imipramine_avoidAnticholinergicEffects_v1",
+      "layer": "preference",
+      "drug": "imipramine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidAnticholinergicEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid anticholinergic effects preference penalized medications with high anticholinergic burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_clomipramine_avoidAnticholinergicEffects_v1",
+      "layer": "preference",
+      "drug": "clomipramine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidAnticholinergicEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid anticholinergic effects preference penalized medications with high anticholinergic burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_doxepin_avoidAnticholinergicEffects_v1",
+      "layer": "preference",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "preference": "avoidAnticholinergicEffects",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": -14
+      },
+      "recommendation": {
+        "bucketImpact": "use_with_caution",
+        "action": "preference_adjustment",
+        "patientText": "Avoid anticholinergic effects preference penalized medications with high anticholinergic burden.",
+        "clinicianText": "Preference effect is lower priority than PGx and safety; it cannot override hard-stop rules."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Preference-tolerability match",
+        "expectedEffect": "lower preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_mirtazapine_prefer_sleep_help_v1",
+      "layer": "preference",
+      "drug": "mirtazapine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "preferSleepHelp",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": 12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable",
+        "action": "preference_bonus",
+        "patientText": "Preference for sleep help modestly improved this drug's preference-fit dimension.",
+        "clinicianText": "Preference bonus is intentionally small and cannot overcome safety gates."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedating profile preference match",
+        "expectedEffect": "higher preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_trazodone_prefer_sleep_help_v1",
+      "layer": "preference",
+      "drug": "trazodone",
+      "conditions": {
+        "all": [
+          {
+            "preference": "preferSleepHelp",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": 12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable",
+        "action": "preference_bonus",
+        "patientText": "Preference for sleep help modestly improved this drug's preference-fit dimension.",
+        "clinicianText": "Preference bonus is intentionally small and cannot overcome safety gates."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedating profile preference match",
+        "expectedEffect": "higher preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_doxepin_prefer_sleep_help_v1",
+      "layer": "preference",
+      "drug": "doxepin",
+      "conditions": {
+        "all": [
+          {
+            "preference": "preferSleepHelp",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": 12
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable",
+        "action": "preference_bonus",
+        "patientText": "Preference for sleep help modestly improved this drug's preference-fit dimension.",
+        "clinicianText": "Preference bonus is intentionally small and cannot overcome safety gates."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Sedating profile preference match",
+        "expectedEffect": "higher preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_bupropion_prefer_energizing_v1",
+      "layer": "preference",
+      "drug": "bupropion",
+      "conditions": {
+        "all": [
+          {
+            "preference": "preferEnergizingProfile",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable",
+        "action": "preference_bonus",
+        "patientText": "Preference for an energizing profile modestly improved this drug's preference-fit dimension.",
+        "clinicianText": "Preference bonus is intentionally small and cannot overcome safety gates."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Activating profile preference match",
+        "expectedEffect": "higher preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_fluoxetine_prefer_energizing_v1",
+      "layer": "preference",
+      "drug": "fluoxetine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "preferEnergizingProfile",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable",
+        "action": "preference_bonus",
+        "patientText": "Preference for an energizing profile modestly improved this drug's preference-fit dimension.",
+        "clinicianText": "Preference bonus is intentionally small and cannot overcome safety gates."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Activating profile preference match",
+        "expectedEffect": "higher preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "preference_venlafaxine_prefer_energizing_v1",
+      "layer": "preference",
+      "drug": "venlafaxine",
+      "conditions": {
+        "all": [
+          {
+            "preference": "preferEnergizingProfile",
+            "value": true
+          }
+        ]
+      },
+      "effect": {
+        "preferenceFitDelta": 10
+      },
+      "recommendation": {
+        "bucketImpact": "reasonable",
+        "action": "preference_bonus",
+        "patientText": "Preference for an energizing profile modestly improved this drug's preference-fit dimension.",
+        "clinicianText": "Preference bonus is intentionally small and cannot overcome safety gates."
+      },
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "explainability": {
+        "mechanism": "Activating profile preference match",
+        "expectedEffect": "higher preference fit",
+        "riskType": "preference"
+      },
+      "last_reviewed": "2026-05-14"
+    }
+  ]
+}

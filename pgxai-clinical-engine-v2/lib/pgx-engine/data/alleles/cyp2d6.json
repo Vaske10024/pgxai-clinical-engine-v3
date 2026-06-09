@@ -1,0 +1,74 @@
+{
+  "gene": "CYP2D6",
+  "source_id": "cpic_sri_2023",
+  "alleles": {
+    "*1": {
+      "function": "normal",
+      "activity": 1,
+      "label": "normal function"
+    },
+    "*2": {
+      "function": "normal",
+      "activity": 1,
+      "label": "normal function"
+    },
+    "*4": {
+      "function": "no_function",
+      "activity": 0,
+      "label": "no function"
+    },
+    "*5": {
+      "function": "no_function",
+      "activity": 0,
+      "label": "gene deletion / no function"
+    },
+    "*10": {
+      "function": "decreased",
+      "activity": 0.5,
+      "label": "decreased function"
+    },
+    "*17": {
+      "function": "decreased",
+      "activity": 0.5,
+      "label": "decreased function"
+    },
+    "*41": {
+      "function": "decreased",
+      "activity": 0.5,
+      "label": "decreased function"
+    },
+    "*3": {
+      "function": "no_function",
+      "activity": 0,
+      "label": "no function"
+    },
+    "*6": {
+      "function": "no_function",
+      "activity": 0,
+      "label": "no function"
+    }
+  },
+  "phenotypeThresholds": [
+    {
+      "max": 0,
+      "phenotype": "poor"
+    },
+    {
+      "min": 0.001,
+      "max": 1.0,
+      "phenotype": "intermediate"
+    },
+    {
+      "min": 1.001,
+      "max": 2.25,
+      "phenotype": "normal"
+    },
+    {
+      "min": 2.251,
+      "phenotype": "ultrarapid"
+    }
+  ],
+  "notes": [
+    "Simplified activity-score resolver for demo inputs, not a replacement for a certified PGx interpretation pipeline."
+  ]
+}

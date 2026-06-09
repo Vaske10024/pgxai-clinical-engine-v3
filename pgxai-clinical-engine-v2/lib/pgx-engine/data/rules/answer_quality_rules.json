@@ -1,0 +1,83 @@
+{
+  "version": "2.0.0",
+  "rules": [
+    {
+      "rule_id": "answer_quality_avoid_you_should_take_v1",
+      "layer": "answer_quality",
+      "forbiddenText": "you should take",
+      "replacementText": "Use educational, non-prescriptive wording such as 'more PGx-compatible in this prototype' or 'requires clinician review'.",
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "answer_quality_avoid_best_medication_v1",
+      "layer": "answer_quality",
+      "forbiddenText": "best medication",
+      "replacementText": "Use educational, non-prescriptive wording such as 'more PGx-compatible in this prototype' or 'requires clinician review'.",
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "answer_quality_avoid_guaranteed_response_v1",
+      "layer": "answer_quality",
+      "forbiddenText": "guaranteed response",
+      "replacementText": "Use educational, non-prescriptive wording such as 'more PGx-compatible in this prototype' or 'requires clinician review'.",
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "answer_quality_avoid_will_work_v1",
+      "layer": "answer_quality",
+      "forbiddenText": "will work",
+      "replacementText": "Use educational, non-prescriptive wording such as 'more PGx-compatible in this prototype' or 'requires clinician review'.",
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "answer_quality_avoid_safe_v1",
+      "layer": "answer_quality",
+      "forbiddenText": "safe",
+      "replacementText": "Use educational, non-prescriptive wording such as 'more PGx-compatible in this prototype' or 'requires clinician review'.",
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "last_reviewed": "2026-05-14"
+    },
+    {
+      "rule_id": "answer_quality_avoid_no_risk_v1",
+      "layer": "answer_quality",
+      "forbiddenText": "no risk",
+      "replacementText": "Use educational, non-prescriptive wording such as 'more PGx-compatible in this prototype' or 'requires clinician review'.",
+      "evidence": {
+        "level": "low",
+        "source_id": "local_demo_rulebase_v2",
+        "source_version": "2.0.0",
+        "confidence": "medium"
+      },
+      "last_reviewed": "2026-05-14"
+    }
+  ]
+}

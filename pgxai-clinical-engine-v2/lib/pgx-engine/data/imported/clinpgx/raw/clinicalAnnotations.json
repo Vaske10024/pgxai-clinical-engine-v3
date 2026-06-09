@@ -1,0 +1,104 @@
+{
+  "data": [
+    {
+      "id": "fixture-clinical-paroxetine-cyp2d6-pm",
+      "name": "Clinical annotation for paroxetine and CYP2D6",
+      "sourceType": "clinical_annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "drug": {
+        "name": "paroxetine"
+      },
+      "gene": {
+        "symbol": "CYP2D6"
+      },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "primary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "high",
+      "recommendationText": "CYP2D6 poor metabolizer status may increase modeled paroxetine exposure in this prototype.",
+      "sourceEvidenceLevel": "clinical_annotation"
+    },
+    {
+      "id": "fixture-clinical-venlafaxine-cyp2d6-pm",
+      "name": "Clinical annotation for venlafaxine and CYP2D6",
+      "sourceType": "clinical_annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "drug": {
+        "name": "venlafaxine"
+      },
+      "gene": {
+        "symbol": "CYP2D6"
+      },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "primary",
+      "mechanism": "altered_metabolite_balance",
+      "impactDirection": "altered_metabolite_balance",
+      "impactMagnitude": "high",
+      "recommendationText": "CYP2D6 poor metabolizer status may alter modeled venlafaxine to active-metabolite balance and requires clinician interpretation.",
+      "sourceEvidenceLevel": "clinical_annotation"
+    },
+    {
+      "id": "fixture-clinical-duloxetine-cyp2d6-pm",
+      "name": "Clinical annotation for duloxetine and CYP2D6",
+      "sourceType": "clinical_annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "drug": {
+        "name": "duloxetine"
+      },
+      "gene": {
+        "symbol": "CYP2D6"
+      },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "secondary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "moderate",
+      "recommendationText": "CYP2D6 poor metabolizer status may increase modeled duloxetine exposure, with limited confidence in this prototype.",
+      "sourceEvidenceLevel": "clinical_annotation"
+    },
+    {
+      "id": "fixture-clinical-fluoxetine-cyp2d6-pm",
+      "name": "Clinical annotation for fluoxetine and CYP2D6",
+      "sourceType": "clinical_annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "drug": {
+        "name": "fluoxetine"
+      },
+      "gene": {
+        "symbol": "CYP2D6"
+      },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "secondary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "moderate",
+      "recommendationText": "CYP2D6 poor metabolizer status may increase modeled fluoxetine exposure, with limited confidence in this prototype.",
+      "sourceEvidenceLevel": "clinical_annotation"
+    },
+    {
+      "id": "fixture-clinical-bupropion-cyp2b6-pm",
+      "name": "Clinical annotation for bupropion and CYP2B6",
+      "sourceType": "clinical_annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/clinicalAnnotation",
+      "drug": {
+        "name": "bupropion"
+      },
+      "gene": {
+        "symbol": "CYP2B6"
+      },
+      "phenotype": "poor metabolizer",
+      "geneRelevance": "primary",
+      "mechanism": "altered_activation",
+      "impactDirection": "altered_metabolite_balance",
+      "impactMagnitude": "moderate",
+      "recommendationText": "CYP2B6 poor metabolizer status may alter modeled bupropion metabolite balance; confidence is limited and clinician interpretation is required.",
+      "sourceEvidenceLevel": "clinical_annotation"
+    }
+  ]
+}

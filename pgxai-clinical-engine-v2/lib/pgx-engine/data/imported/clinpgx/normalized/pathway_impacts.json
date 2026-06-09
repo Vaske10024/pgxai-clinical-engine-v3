@@ -1,0 +1,55 @@
+{
+  "impacts": [
+    {
+      "id": "clinpgx_mirtazapine_cyp2d6_poor_fixture_pathway_mirtazapine_cyp2d6",
+      "sourceSystem": "clinpgx",
+      "sourceObjectType": "pathway",
+      "sourceId": "fixture-pathway-mirtazapine-cyp2d6",
+      "sourceName": "Pathway-style mirtazapine CYP2D6 annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/pathway",
+      "drugId": "mirtazapine",
+      "drugName": "Mirtazapine",
+      "gene": "CYP2D6",
+      "phenotype": "poor",
+      "geneRelevance": "minor",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "low",
+      "recommendationText": "Pathway-style source data suggests CYP2D6 may contribute to mirtazapine metabolism; this is modeled as a low-confidence review signal.",
+      "sourceEvidenceLevel": "pathway",
+      "confidence": "low",
+      "importedAt": "2026-05-15T13:30:10.990Z",
+      "requiresHumanReview": true,
+      "reviewNotes": [
+        "Evidence tier is low or uncertain; human review recommended before using outside prototype evaluation."
+      ]
+    },
+    {
+      "id": "clinpgx_fluvoxamine_cyp2d6_poor_fixture_pathway_fluvoxamine_cyp2d6",
+      "sourceSystem": "clinpgx",
+      "sourceObjectType": "pathway",
+      "sourceId": "fixture-pathway-fluvoxamine-cyp2d6",
+      "sourceName": "Pathway-style fluvoxamine CYP2D6 annotation",
+      "sourceVersion": "fixture-2026-05-15",
+      "sourceUrl": "https://api.pharmgkb.org/data/pathway",
+      "drugId": "fluvoxamine",
+      "drugName": "Fluvoxamine",
+      "gene": "CYP2D6",
+      "phenotype": "poor",
+      "geneRelevance": "secondary",
+      "mechanism": "reduced_clearance",
+      "impactDirection": "higher_exposure",
+      "impactMagnitude": "low",
+      "recommendationText": "Pathway-style source data suggests CYP2D6 may contribute to fluvoxamine metabolism; this is modeled as a limited-confidence review signal.",
+      "sourceEvidenceLevel": "pathway",
+      "confidence": "low",
+      "importedAt": "2026-05-15T13:30:10.990Z",
+      "requiresHumanReview": true,
+      "reviewNotes": [
+        "Evidence tier is low or uncertain; human review recommended before using outside prototype evaluation."
+      ]
+    }
+  ],
+  "skipped": []
+}

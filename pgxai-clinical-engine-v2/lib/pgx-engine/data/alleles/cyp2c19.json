@@ -1,0 +1,37 @@
+{
+  "gene": "CYP2C19",
+  "source_id": "cpic_sri_2023",
+  "alleles": {
+    "*1": {
+      "function": "normal",
+      "label": "normal function"
+    },
+    "*2": {
+      "function": "no_function",
+      "label": "no function"
+    },
+    "*3": {
+      "function": "no_function",
+      "label": "no function"
+    },
+    "*4": {
+      "function": "no_function",
+      "label": "no function"
+    },
+    "*17": {
+      "function": "increased",
+      "label": "increased function"
+    }
+  },
+  "phenotypeMap": {
+    "normal+normal": "normal",
+    "normal+no_function": "intermediate",
+    "no_function+no_function": "poor",
+    "increased+normal": "rapid",
+    "increased+increased": "ultrarapid",
+    "increased+no_function": "intermediate"
+  },
+  "notes": [
+    "Function-pair resolver. Mixed no-function/increased diplotypes are treated conservatively as intermediate with medium confidence."
+  ]
+}

@@ -1,0 +1,7 @@
+import { PageShell } from "@/components/layout/PageShell";
+import { SafetyDisclaimer } from "@/components/layout/SafetyDisclaimer";
+import { RoadmapTimeline } from "@/components/results/RoadmapTimeline";
+import { Card, CardHeader } from "@/components/ui/Card";
+export default function RoadmapPage() {
+  return <PageShell eyebrow="Roadmap" title="From hackathon MVP to governed clinical software" description="The roadmap emphasizes evidence governance, validation, integration, auditability, and production deployment."><div className="space-y-6"><SafetyDisclaimer /><RoadmapTimeline /><Card><CardHeader title="Production-readiness themes" /><div className="grid gap-4 md:grid-cols-3"><div className="rounded-2xl bg-slate-50 p-4"><h3 className="font-black">Governance</h3><p className="mt-2 text-sm leading-6 text-slate-600">Clinical review board, versioned rules, source traceability, audit logs, and reproducible releases.</p></div><div className="rounded-2xl bg-slate-50 p-4"><h3 className="font-black">Integration</h3><p className="mt-2 text-sm leading-6 text-slate-600">FHIR / CDS Hooks, RxNorm medication normalization, DailyMed labels, and clinical workflow hooks.</p></div><div className="rounded-2xl bg-slate-50 p-4"><h3 className="font-black">Validation</h3><p className="mt-2 text-sm leading-6 text-slate-600">Clinical validation suite, golden cases, performance monitoring, and safety-review gates.</p></div></div></Card></div></PageShell>;
+}

@@ -1,0 +1,7 @@
+import type { RecommendationResult } from "@/lib/types";
+import { Card, CardHeader } from "@/components/ui/Card";
+import { BucketBadge, EvidenceBadge } from "./Badges";
+import { ScoreBars } from "./ScoreBars";
+export function DrugComparisonTable({ results }: { results: RecommendationResult[] }) {
+  return <Card><CardHeader title="Drug comparison" description="Side-by-side PGx fit, safety warnings, preference fit, evidence, and explanation." />{results.length < 2 ? <p className="text-sm text-slate-600">Select at least two unique medications.</p> : <div className="grid gap-4 lg:grid-cols-3">{results.map((r) => <article key={r.drugId} className="rounded-2xl border border-slate-200 bg-slate-50 p-4"><h3 className="text-xl font-black">{r.drugName}</h3><div className="mt-2 flex flex-wrap gap-2"><BucketBadge bucket={r.bucket} /><EvidenceBadge level={r.evidenceLevel} /></div><p className="mt-3 text-sm leading-6 text-slate-600">{r.summaryExplanation}</p><div className="mt-4"><ScoreBars scores={r.scores} /></div><p className="mt-4 text-sm font-black">Explanation</p><ul className="mt-2 space-y-1 text-sm leading-6 text-slate-600">{r.topReasons.map((w) => <li key={w}>• {w}</li>)}</ul><p className="mt-4 text-sm font-black">What would change this result?</p><ul className="mt-2 space-y-1 text-sm leading-6 text-slate-600">{r.counterfactuals.slice(0, 3).map((c) => <li key={c.label}>• {c.explanation}</li>)}</ul></article>)}</div>}</Card>;
+}

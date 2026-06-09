@@ -1,0 +1,41 @@
+{
+  "name": "pgxai-clinical-engine-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PGxAI Clinical Engine v2 — educational pharmacogenomic antidepressant ranking prototype with evidence-aware rules",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "validate:rules": "node scripts/validate-rules.mjs",
+    "test:engine": "vitest run tests/engine.test.ts",
+    "test:golden": "vitest run tests/golden.test.ts",
+    "test:coverage": "node scripts/validate-coverage.mjs",
+    "test": "vitest run",
+    "sync:clinpgx": "node scripts/clinpgx/sync-clinpgx.mjs",
+    "fetch:clinpgx": "node scripts/clinpgx/fetch-guidelines.mjs",
+    "build:clinpgx-rules": "node scripts/clinpgx/build-gene-drug-impacts.mjs && node scripts/clinpgx/build-rules.mjs",
+    "validate:clinpgx": "node scripts/clinpgx/validate-clinpgx-import.mjs",
+    "validate:all": "npm run validate:clinpgx && npm run validate:rules && npm run test:coverage",
+    "refresh:rules": "node scripts/clinpgx/refresh-rules.mjs"
+  },
+  "dependencies": {
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.29",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "10.4.21",
+    "postcss": "^8.5.14",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.8.3",
+    "vitest": "3.1.4"
+  },
+  "overrides": {
+    "postcss": "^8.5.14"
+  }
+}
